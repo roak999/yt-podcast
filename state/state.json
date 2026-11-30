@@ -66,9 +66,27 @@
     "XRpU4DsHeKA": "2026-11-29",
     "A3vAEwJ-xXM": "2026-11-29",
     "CDG8-QrYgN8": "2026-11-29",
-    "R8Em5BOBPuE": "2026-11-30"
+    "R8Em5BOBPuE": "2026-11-30",
+    "OrTpWLGlzns": "2026-11-30",
+    "O7rQPa615lI": "2026-11-30",
+    "-BIZf_s1ZdE": "2026-11-30",
+    "dXp5luZuaak": "2026-11-30",
+    "zCK7yjOpgrI": "2026-11-30",
+    "aICA-sYIOKY": "2026-11-30",
+    "vZu4YqmSIGI": "2026-11-30"
   },
   "episodes": [
+    {
+      "tag": "ep-20261130-2326",
+      "guid": "ep-20261130-2326",
+      "title": "11/30 週明け日経6万円回復期待とCEOリスク徹底分析",
+      "day": "2026-11-30",
+      "description": "2026年11月30日の投資情報をお届けします。日経平均の6万円回復やAI・半導体株の動向に加え、過去のデータから見る市場の底打ち、さらに大企業を揺るがす「CEOリスク」について5本の動画から読み解きます。\n\n取り上げた動画:\n・株投ハタチャンネル「2026年11月29日（日）週明けの相場予想。日経平均株価は6万円回復を試す展開か。AI・半導体株に「底打ち説」浮上。」 https://www.youtube.com/watch?v=-BIZf_s1ZdE\n・高田資産コンサル「【大底の3日後、投資家はまだ弱気だった】日経平均・S&P500の反発を信じてよいのか？アンソロピック急反発、ブラックフライデー好調 #日経平均 #SP500 #アンソロピック #高田資産コンサル」 https://www.youtube.com/watch?v=dXp5luZuaak\n・いけがみ【元メガバンク機関投資家】「【相場解説】恐怖指数が1週間で30%急低下！過去36年で10回だけのサインと来週の日米株の見通し【配信日11/29】」 https://www.youtube.com/watch?v=zCK7yjOpgrI\n・朝倉慶のASK1「2026年11月30日【医薬品3社と過去言及2社】（市況放送【毎日配信】）」 https://www.youtube.com/watch?v=aICA-sYIOKY\n・楽待 RAKUMACHI「【NVIDIAの衝撃】米国株投資の「CEOリスク」徹底分析！トップ交代で株価はどう動く？／Tesla／Anthropic／Apple／Microsoft／Amazon《岡元兵八郎（ハッチ）×大川智宏》」 https://www.youtube.com/watch?v=vZu4YqmSIGI",
+      "pub_date": "Mon, 30 Nov 2026 23:26:01 +0900",
+      "url": "https://github.com/roak999/yt-podcast/releases/download/ep-20261130-2326/ep-20261130-2326.mp3",
+      "bytes": 11318139,
+      "duration": "00:23:34"
+    },
     {
       "tag": "ep-20261130-1737",
       "guid": "ep-20261130-1737",
@@ -205,5 +223,5 @@
       "duration": "00:03:03"
     }
   ],
-  "last_collect_at": "2026-11-29T17:24:30+09:00"
+  "last_collect_at": "2026-11-30T23:16:39.479413+09:00"
 }
