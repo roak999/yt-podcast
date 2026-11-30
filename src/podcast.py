@@ -181,20 +181,19 @@ def resolve_channel_id(url: str) -> str | None:
     return None
 
 
-def target_day(now: dt.datetime, cfg: dict) -> dt.date:
-    """どの日の配信を対象にするか（日本時間）。
-    GitHubの都合で実行が翌朝にずれ込むことがあるので、正午より前の実行は前日分として扱う。"""
-    day = now.date()
-    if now.hour < cfg["collect"].get("day_boundary_hour", 12):
-        day -= dt.timedelta(days=1)
-    return day
+def collect_window(cfg: dict, state: dict, now: dt.datetime) -> tuple[dt.datetime, dt.datetime]:
+    """対象期間: 前回の変換（動画集め）の時刻から今まで。
+    前回の記録がないときや間が空きすぎたときは、最大 max_lookback_hours 時間前まで。"""
+    max_h = cfg["collect"].get("max_lookback_hours", 48)
+    oldest = now - dt.timedelta(hours=max_h)
+    last = state.get("last_collect_at")
+    start = dt.datetime.fromisoformat(last) if last else now - dt.timedelta(hours=24)
+    return max(start, oldest), now
 
 
-def collect_videos(cfg: dict, state: dict, day: dt.date) -> list[dict]:
-    """対象日（日本時間 0:00〜23:59）に配信された動画を集める。"""
+def collect_videos(cfg: dict, state: dict, start: dt.datetime, end: dt.datetime) -> list[dict]:
+    """start〜end の間に配信された動画を集める。"""
     c = cfg["collect"]
-    start = dt.datetime.combine(day, dt.time(0, 0), JST)
-    end = start + dt.timedelta(days=1)
     videos = []
     for ch in cfg["channels"]:
         name = ch["name"]
@@ -696,9 +695,20 @@ def main():
     DOCS.mkdir(exist_ok=True)
 
     now_jst = dt.datetime.now(JST)
-    day = target_day(now_jst, cfg)
-    log(f"対象日: {day:%Y-%m-%d}（日本時間）に配信された動画")
-    videos = collect_videos(cfg, state, day)
+    day = now_jst.date()
+
+    # GitHubの定時実行（予備）は大幅に遅れて翌朝に動くことがある。
+    # 直近20時間以内に番組を作っていれば、何もせず終わる（夜の動画は次の夕方の回に入れるため）。
+    if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and state.get("last_collect_at"):
+        since = now_jst - dt.datetime.fromisoformat(state["last_collect_at"])
+        if since < dt.timedelta(hours=20):
+            log(f"前回の変換から{since.total_seconds() / 3600:.1f}時間しか経っていないため、予備の定時実行はスキップします。")
+            gh_output(has_episode="false")
+            return
+
+    win_start, win_end = collect_window(cfg, state, now_jst)
+    log(f"対象期間: {win_start:%m/%d %H:%M} 〜 {win_end:%m/%d %H:%M}（日本時間）に配信された動画")
+    videos = collect_videos(cfg, state, win_start, win_end)
     log(f"新着動画: {len(videos)}本")
     for v in videos:
         log(f"  - [{v['channel']}] {v['title']}")
@@ -707,6 +717,7 @@ def main():
 
     def finish_without_episode(reason: str):
         log(reason)
+        state["last_collect_at"] = now_jst.isoformat()
         (DOCS / "feed.xml").write_text(build_feed(cfg, state["episodes"], site_url), "utf-8")
         save_state(state)
         gh_output(has_episode="false")
@@ -791,6 +802,7 @@ def main():
     transcript = "\n".join(f"**{l['speaker']}**: {l['text']}" for l in script["lines"])
     (OUT / "release_notes.md").write_text(f"### 取り上げた動画\n{sources}\n\n### 台本\n{transcript}\n", "utf-8")
     (OUT / "delete_tags.txt").write_text("".join(e["tag"] + "\n" for e in old), "utf-8")
+    state["last_collect_at"] = now_jst.isoformat()
     (DOCS / "feed.xml").write_text(build_feed(cfg, state["episodes"], site_url), "utf-8")
     save_state(state)
     gh_output(has_episode="true", tag=tag, mp3=str(mp3), title=title)

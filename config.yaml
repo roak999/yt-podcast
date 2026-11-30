@@ -30,8 +30,8 @@ channels:
     url: https://www.youtube.com/@ukyou220
 
 collect:
-  day_boundary_hour: 12      # 対象はその日（日本時間）に配信された動画だけ。実行がこの時刻より前にずれ込んだ場合は前日分を対象にする
-  max_videos: 8              # 1日に扱う最大本数
+  max_lookback_hours: 48     # 対象は「前回の変換〜今」に配信された動画。間が空いたときも最大でこの時間前まで
+  max_videos: 10             # 1回で扱う最大本数（超えたら新しい順）
   skip_shorts: true          # ショート動画は除外
   parallel: 3                # 同時に要約する本数
   video_fps: 0.2             # 映像を何秒に1コマ見るか（0.2 = 5秒に1コマ。話が中心の動画なら十分）
