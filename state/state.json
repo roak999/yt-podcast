@@ -78,9 +78,22 @@
     "UiyRSrKFYfs": "2026-12-02",
     "tHmsUy7IcJU": "2026-12-02",
     "Rhn1MYUF8_I": "2026-12-02",
-    "Mxrnv1rUk0o": "2026-12-02"
+    "Mxrnv1rUk0o": "2026-12-02",
+    "KE5C4dzxl8Y": "2026-12-02",
+    "VthmzZVIbuo": "2026-12-02"
   },
   "episodes": [
+    {
+      "tag": "ep-20261202-1729",
+      "guid": "ep-20261202-1729",
+      "title": "12/2 日経平均5日続伸と信用買い残減！底入れサインと戻り相場の見通し",
+      "day": "2026-12-02",
+      "description": "2026年12月2日の日本株市場について2本の動画を解説します。日経平均が5日続伸し25日移動平均線を上回る中、信用買い残の減少による底入れサインや、AI半導体株の復活とTOPIX優位の展開など、専門家の見解を比較して投資戦略を整理します。\n\n取り上げた動画:\n・株投ハタチャンネル「12月2日(水）日経平均は276円高。33営業日ぶりに終値で25日線上抜く。TOPIXは終値で200日線上抜く。信用買い残の急減も好材料。」 https://www.youtube.com/watch?v=KE5C4dzxl8Y\n・朝倉慶のASK1「2026年12月2日【日経平均5日続伸　円安止まらず】（市況放送【毎日配信】）」 https://www.youtube.com/watch?v=VthmzZVIbuo",
+      "pub_date": "Wed, 02 Dec 2026 17:29:26 +0900",
+      "url": "https://github.com/roak999/yt-podcast/releases/download/ep-20261202-1729/ep-20261202-1729.mp3",
+      "bytes": 13036376,
+      "duration": "00:27:09"
+    },
     {
       "tag": "ep-20261202-1512",
       "guid": "ep-20261202-1512",
@@ -218,17 +231,7 @@
       "url": "https://github.com/roak999/yt-podcast/releases/download/ep-20261121-1830/ep-20261121-1830.mp3",
       "bytes": 11969765,
       "duration": "00:24:56"
-    },
-    {
-      "tag": "ep-20261120-1845",
-      "guid": "ep-20261120-1845",
-      "title": "11/20 アンソロピック上場と株安・AI投資の勝ち筋",
-      "description": "2026年11月20日の日経平均3000円超安やアンソロピックIPOを巡り、専門家5名が相場見通しやリスク管理、AIモデルのコモディティ化とインフラ投資戦略を解説します。\n\n取り上げた動画:\n・楽待 RAKUMACHI「【中島聡】Anthropic史上最大級IPOは「買い」なのか／NVIDIA「革ジャン」更迭、実は追い風？／Microsoftに学ぶAIバブル論の本質／SpaceXと対中共闘も？／「SaaSの死」再来か」 https://www.youtube.com/watch?v=W7cywy8CrJQ\n・朝倉慶のASK1「2026年11月20日　AIブームは不変　株は再び大幅上昇へ　2026年11/21ASAKURAセミナー【朝倉慶の株式投資・株式相場解説】」 https://www.youtube.com/watch?v=sRAvbmQ2mtY\n・株投ハタチャンネル「11月20日（金）日経平均終値は3007円安の56436円。AI・半導体関連株の下げがきつく、3連休を前にリスク回避の動きが強まる。」 https://www.youtube.com/watch?v=Gknqi2x_Nas\n・朝倉慶のASK1「2026年11月20日【日経平均５％安　アンソロピック初値割れ響く】（市況放送【毎日配信】）」 https://www.youtube.com/watch?v=8I2sXGQDmLY\n・いけがみ【元メガバンク機関投資家】「【新たな異変】株式市場が崩れる本当の理由...。中国が仕掛ける「AIの値段をゼロにする作戦」と日米株のこれからを元機関投資家が徹底解説します」 https://www.youtube.com/watch?v=I6hYegtgdyg",
-      "pub_date": "Fri, 20 Nov 2026 18:45:21 +0900",
-      "url": "https://github.com/roak999/yt-podcast/releases/download/ep-20261120-1845/ep-20261120-1845.mp3",
-      "bytes": 14398009,
-      "duration": "00:29:59"
     }
   ],
-  "last_collect_at": "2026-12-02T15:05:11.223449+09:00"
+  "last_collect_at": "2026-12-02T17:24:36.596216+09:00"
 }
