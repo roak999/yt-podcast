@@ -74,9 +74,24 @@
     "zCK7yjOpgrI": "2026-11-30",
     "aICA-sYIOKY": "2026-11-30",
     "vZu4YqmSIGI": "2026-11-30",
-    "7nH6khPkX6Q": "2026-12-01"
+    "7nH6khPkX6Q": "2026-12-01",
+    "UiyRSrKFYfs": "2026-12-02",
+    "tHmsUy7IcJU": "2026-12-02",
+    "Rhn1MYUF8_I": "2026-12-02",
+    "Mxrnv1rUk0o": "2026-12-02"
   },
   "episodes": [
+    {
+      "tag": "ep-20261202-1512",
+      "guid": "ep-20261202-1512",
+      "title": "12/2 日米利上げとAIバブルの行方、そして高配当株投資の魅力",
+      "day": "2026-12-02",
+      "description": "2026年12月2日の投資情報をデイリーでまとめます。AIバブル崩壊のリスクや日米のダブル利上げ見通し、長期のインカムゲイン投資について分かりやすく解説します。\n\n取り上げた動画:\n・バフェット太郎「【危険】AIバブル崩壊で韓国株暴落　集中と借金のリスク」 https://www.youtube.com/watch?v=UiyRSrKFYfs\n・朝倉慶のASK1「2026年12月1日【日経平均続伸　AIの借金が和らいだ1日】（市況放送【毎日配信】）」 https://www.youtube.com/watch?v=tHmsUy7IcJU\n・いけがみ【元メガバンク機関投資家】「【12月が分岐点】日米ダブル利上げで株式市場はどうなる？市場がまだ気づいていない「1月」と「借金」のリスクを徹底開設します」 https://www.youtube.com/watch?v=Rhn1MYUF8_I\n・楽待 RAKUMACHI「【配当金生活】氷河期激務サラリーマンが、年収300万円から「年配当800万円」でFIRE！増配株の魅力とは／暴落もダメージが少ないインカムゲインの魅力《Ricky×野沢春日・個人投資家インタビュー》」 https://www.youtube.com/watch?v=Mxrnv1rUk0o",
+      "pub_date": "Wed, 02 Dec 2026 15:12:42 +0900",
+      "url": "https://github.com/roak999/yt-podcast/releases/download/ep-20261202-1512/ep-20261202-1512.mp3",
+      "bytes": 12633930,
+      "duration": "00:26:19"
+    },
     {
       "tag": "ep-20261201-1725",
       "guid": "ep-20261201-1725",
@@ -213,17 +228,7 @@
       "url": "https://github.com/roak999/yt-podcast/releases/download/ep-20261120-1845/ep-20261120-1845.mp3",
       "bytes": 14398009,
       "duration": "00:29:59"
-    },
-    {
-      "tag": "ep-20261119-1851",
-      "guid": "ep-20261119-1851",
-      "title": "11/19 AI相場の転換点と守りの投資戦略",
-      "description": "2026年11月19日の投資YouTubeから5本の動画をピックアップ。エヌビディア決算と経営陣交代、アンソロピックIPOへの期待、テクニカル悪化が警戒される日米市場の行方、さらに米国債券を活用した守りのポートフォリオまで、耳だけで分かりやすく整理します。\n\n取り上げた動画:\n・株投ハタチャンネル「11月19日（木）日経平均は419円高。終値で25MAが200MAを下抜けるDCを示現。アンソロピックのIPOが低迷相場の起爆剤となるか！」 https://www.youtube.com/watch?v=imcRpwwmDac\n・楽待 RAKUMACHI「【杉村太蔵×佐田志歩】利回り10%台の米国債券も?株だけ投資家が知らない「米国債券」／アルファベット100年債・マイクロソフト・オラクル社債はアリ？／2万銘柄をスマホで選べる！守って増やすPFとは」 https://www.youtube.com/watch?v=4H6Jh5PWDB8\n・朝倉慶のASK1「2026年11月19日【日経平均なんとか下げ止まり！？　期待されるアンソロピック上場】（市況放送【毎日配信】）」 https://www.youtube.com/watch?v=uAgqKC73IiQ\n・いけがみ【元メガバンク機関投資家】「【攻めから守りへ】AI業界のトップ交代と過去最高決算...。エヌビディアに起きた本当の異変、下落相場とどう向き合うのかを元機関投資家が徹底解説します」 https://www.youtube.com/watch?v=lcdxVTmUoAA\n・バフェット太郎「半導体バブル終焉　SOXL大暴落　壊滅危機」 https://www.youtube.com/watch?v=ZmJtEaYyPZg",
-      "pub_date": "Thu, 19 Nov 2026 18:51:17 +0900",
-      "url": "https://github.com/roak999/yt-podcast/releases/download/ep-20261119-1851/ep-20261119-1851.mp3",
-      "bytes": 13507114,
-      "duration": "00:28:08"
     }
   ],
-  "last_collect_at": "2026-12-01T17:24:23.811508+09:00"
+  "last_collect_at": "2026-12-02T15:05:11.223449+09:00"
 }
