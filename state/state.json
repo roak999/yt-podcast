@@ -5,7 +5,10 @@
     "楽待 RAKUMACHI": "UCPMJKbrxtpARoTd1b49iUvA",
     "朝倉慶のASK1": "UCax09PmcRoY1R8mfJFBfv0g",
     "いけがみ【元メガバンク機関投資家】": "UCkh8USYh3M-4C94dJQonIgQ",
-    "株投ハタチャンネル": "UCpWK3NCiag-XgdoliCO7Hcw"
+    "株投ハタチャンネル": "UCpWK3NCiag-XgdoliCO7Hcw",
+    "90SecondsJP": "UC8OjykYh8KUVOmez_y3L7PQ",
+    "izumidaizm": "UCxcgtAiWkiSm9BW_u_5OhQA",
+    "いけがみ": "UCkh8USYh3M-4C94dJQonIgQ"
   },
   "processed": {
     "kFjKEiD49q8": "2026-11-18",
@@ -82,9 +85,24 @@
     "KE5C4dzxl8Y": "2026-12-02",
     "VthmzZVIbuo": "2026-12-02",
     "MUWdN4dU9Ec": "2026-12-03",
-    "UgJd_y3AVwg": "2026-12-03"
+    "UgJd_y3AVwg": "2026-12-03",
+    "xMZZs33FrjY": "2026-12-03",
+    "1HlRi6ET37s": "2026-12-04",
+    "cwIpen47RQs": "2026-12-04",
+    "3gg3gc7D2o4": "2026-12-04"
   },
   "episodes": [
+    {
+      "tag": "ep-20261204-0622",
+      "guid": "ep-20261204-0622",
+      "title": "12/3 日経平均6日続伸の足元と歴史的サイクルが示す警戒感",
+      "day": "2026-12-03",
+      "description": "2026年12月3日配信の動画3本をピックアップ。6万1000円台へ上昇した日経平均の足元の強さと、中央銀行の金の動きや歴史的サイクルから読み解く将来の調整リスクについて、各専門家の視点を整理して解説します。\n\n取り上げた動画:\n・いけがみ「【なぜ今？】中央銀行が金を動かし始めた本当の理由。AIバブルと利上げ、世界恐慌の直前とそっくりな今の株式市場が今後どうなるのか解説します」 https://www.youtube.com/watch?v=1HlRi6ET37s\n・朝倉慶のASK1「2026年12月3日【日経平均6日続伸　悲観連鎖の流れ止まるか】（市況放送【毎日配信】）」 https://www.youtube.com/watch?v=cwIpen47RQs\n・楽待 RAKUMACHI「【日経平均200万】株価はこの先30年上がる／相場64年のサイクル／スーパーエルニーニョの影響／世界最大ファンドが日本回帰《渡部清二×瀧澤信》」 https://www.youtube.com/watch?v=3gg3gc7D2o4",
+      "pub_date": "Fri, 04 Dec 2026 06:22:42 +0900",
+      "url": "https://github.com/roak999/yt-podcast/releases/download/ep-20261204-0622/ep-20261204-0622.mp3",
+      "bytes": 8675270,
+      "duration": "00:18:04"
+    },
     {
       "tag": "ep-20261203-1728",
       "guid": "ep-20261203-1728",
@@ -224,17 +242,7 @@
       "url": "https://github.com/roak999/yt-podcast/releases/download/ep-20261124-0531/ep-20261124-0531.mp3",
       "bytes": 12532358,
       "duration": "00:26:06"
-    },
-    {
-      "tag": "ep-20261122-1824",
-      "guid": "ep-20261122-1824",
-      "title": "11/22 巨大アイピーオー後の市場急落と投資戦略および不動産の落とし穴",
-      "description": "2026年11月22日の配信ではYouTubeで話題の動画3本をピックアップします。アンソロピック上場後の株価暴落とエーアイバブル崩壊の懸念、日経平均急落の背景と個人投資家の戦い方、そして不動産物件にまつわるトラブルや防犯対策まで、ジムでの運動中にも分かりやすく解説します。\n\n取り上げた動画:\n・バフェット太郎「【AIバブル崩壊】アンソロピック上場投資家は含み損」 https://www.youtube.com/watch?v=Qsn9wY6DDeo\n・いけがみ【元メガバンク機関投資家】「【緊急解説】なぜ株価は戻らないのか？巨大IPOで株式市場が大暴落...。今個人投資家はどう戦うべきなのか、プロの投資家が徹底解説します」 https://www.youtube.com/watch?v=VUzAggIKL3M\n・楽待 RAKUMACHI「【三木大雲&水溜りボンド・トミー参戦】最恐家怖怪談7連発！優しい不動産社長の正体、壁の向こうから伸びた手…シークエンスはやとも、大赤見ノヴが戦慄！」 https://www.youtube.com/watch?v=BYyuTj0GmaY",
-      "pub_date": "Sun, 22 Nov 2026 18:24:04 +0900",
-      "url": "https://github.com/roak999/yt-podcast/releases/download/ep-20261122-1824/ep-20261122-1824.mp3",
-      "bytes": 15351512,
-      "duration": "00:31:58"
     }
   ],
-  "last_collect_at": "2026-12-03T17:24:14.862883+09:00"
+  "last_collect_at": "2026-12-04T06:22:33.220749+09:00"
 }
