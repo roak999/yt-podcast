@@ -699,10 +699,10 @@ def main():
     day = now_jst.date() - dt.timedelta(days=1) if now_jst.hour < 12 else now_jst.date()
 
     # GitHubの定時実行（予備）は大幅に遅れて翌朝に動くことがある。
-    # 直近20時間以内に番組を作っていれば、何もせず終わる（その後の動画は翌日深夜の回に入れるため）。
+    # 直近12時間以内に動画を集めていれば、何もせず終わる（その後の動画は翌日深夜の回に入れるため）。
     if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and state.get("last_collect_at"):
         since = now_jst - dt.datetime.fromisoformat(state["last_collect_at"])
-        if since < dt.timedelta(hours=20):
+        if since < dt.timedelta(hours=12):
             log(f"前回の変換から{since.total_seconds() / 3600:.1f}時間しか経っていないため、予備の定時実行はスキップします。")
             gh_output(has_episode="false")
             return
