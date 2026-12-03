@@ -11,6 +11,18 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
     <item>
+      <title>12/3 日経平均61609円大幅続伸！年末相場の注目点と需給動向</title>
+      <description>2026年12月3日の日経平均の大幅高とTOPIXの動向、年末に向けた注目イベントや中小型株の動きについて分かりやすく解説します。
+
+取り上げた動画:
+・株投ハタチャンネル「12月3日（木）日経平均大引けは977円高61609円と11月SQ値61414円を上抜く。中間配当の再投資に伴う買い需要が需給面での支え。」 https://www.youtube.com/watch?v=UgJd_y3AVwg</description>
+      <pubDate>Thu, 03 Dec 2026 17:28:16 +0900</pubDate>
+      <guid isPermaLink="false">ep-20261203-1728</guid>
+      <enclosure url="https://github.com/roak999/yt-podcast/releases/download/ep-20261203-1728/ep-20261203-1728.mp3" length="7721799" type="audio/mpeg"/>
+      <itunes:duration>00:16:05</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12/2 日経平均5日続伸と信用買い残減！底入れサインと戻り相場の見通し</title>
       <description>2026年12月2日の日本株市場について2本の動画を解説します。日経平均が5日続伸し25日移動平均線を上回る中、信用買い残の減少による底入れサインや、AI半導体株の復活とTOPIX優位の展開など、専門家の見解を比較して投資戦略を整理します。
 
@@ -193,19 +205,6 @@
       <guid isPermaLink="false">ep-20261122-1824</guid>
       <enclosure url="https://github.com/roak999/yt-podcast/releases/download/ep-20261122-1824/ep-20261122-1824.mp3" length="15351512" type="audio/mpeg"/>
       <itunes:duration>00:31:58</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>11/21 街の未来と米国で稼ぐ日本株</title>
-      <description>2026年11月21日放送。都市再開発の視点から街の将来性を見極める方法と、12月エフオーエムシーを控えた相場環境で米国で稼ぐ日本株に注目する投資戦略を分かりやすく解説します。
-
-取り上げた動画:
-・楽待 RAKUMACHI「【モナキ】サカイJr.が初登場！売れっ子アイドルは一級建築士⁉︎／趣味の「妄想散歩」で意気投合／推しの駅と建物を紹介で「建築愛」が止まらない⁉︎《牧野知弘の不動産インサイト・前編》」 https://www.youtube.com/watch?v=tUvfzysrChw
-・楽待 RAKUMACHI「【暴落か狙い目か】年末相場の運命は12月FOMC／強すぎる米国経済が招く大混乱／キオクシア急落でも上昇率は日経平均で1位／今狙うなら「アメリカで稼ぐ日本株」《大川智宏の不惑のマーケット》」 https://www.youtube.com/watch?v=9UDQKrYEzgQ</description>
-      <pubDate>Sat, 21 Nov 2026 18:30:46 +0900</pubDate>
-      <guid isPermaLink="false">ep-20261121-1830</guid>
-      <enclosure url="https://github.com/roak999/yt-podcast/releases/download/ep-20261121-1830/ep-20261121-1830.mp3" length="11969765" type="audio/mpeg"/>
-      <itunes:duration>00:24:56</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
