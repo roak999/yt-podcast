@@ -10,24 +10,21 @@ podcast:
 
 # 対象チャンネル（追加・削除はここで。id が分からなければ url だけでもOK）
 channels:
-  - name: バフェット太郎
-    id: UCQPPXy9LCznUQHHG_kh6Bpg
-    url: https://www.youtube.com/@buffett_taro
-  - name: 高田資産コンサル
-    id: UCzhFASYte7zGWIgVS7PgUaA
-    url: https://www.youtube.com/@takadatomoo
-  - name: 楽待 RAKUMACHI
-    id: UCPMJKbrxtpARoTd1b49iUvA
-    url: https://www.youtube.com/@rakumachi
+  - name: 90SecondsJP
+    url: https://www.youtube.com/@90SecondsJP
+  - name: izumidaizm
+    url: https://www.youtube.com/@izumidaizm
   - name: 朝倉慶のASK1
     id: UCax09PmcRoY1R8mfJFBfv0g
     url: https://www.youtube.com/@info_ask1
-  - name: いけがみ【元メガバンク機関投資家】
-    id: UCkh8USYh3M-4C94dJQonIgQ
-    url: https://www.youtube.com/channel/UCkh8USYh3M-4C94dJQonIgQ
   - name: 株投ハタチャンネル
     id: UCpWK3NCiag-XgdoliCO7Hcw
     url: https://www.youtube.com/@ukyou220
+  - name: 楽待 RAKUMACHI
+    id: UCPMJKbrxtpARoTd1b49iUvA
+    url: https://www.youtube.com/@rakumachi
+  - name: いけがみ
+    url: https://www.youtube.com/@%E3%81%84%E3%81%91%E3%81%8C%E3%81%BF-e5n
 
 collect:
   max_lookback_hours: 48     # 対象は「前回の変換〜今」に配信された動画。間が空いたときも最大でこの時間前まで
