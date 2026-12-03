@@ -414,7 +414,7 @@ CORNER_PROMPT = """あなたは投資情報ポッドキャスト「{title}」の
 {notes}
 """
 
-FRAME_PROMPT = """あなたは投資情報ポッドキャスト「{title}」の構成作家です。今日（{date}）は{n}本の動画を1本ずつ紹介します。
+FRAME_PROMPT = """あなたは投資情報ポッドキャスト「{title}」の構成作家です。今回は{date}に配信された{n}本の動画を1本ずつ紹介します（放送は翌朝に聞かれます）。
 番組の「オープニング」と「エンディング」の掛け合い台本、エピソードのタイトルと概要を書いてください（各動画のコーナーは別に書くので不要）。
 
 {cast}
@@ -695,10 +695,11 @@ def main():
     DOCS.mkdir(exist_ok=True)
 
     now_jst = dt.datetime.now(JST)
-    day = now_jst.date()
+    # 深夜（日本時間1時ごろ）に前日分の動画をまとめるため、正午より前の実行は前日の回として扱う
+    day = now_jst.date() - dt.timedelta(days=1) if now_jst.hour < 12 else now_jst.date()
 
     # GitHubの定時実行（予備）は大幅に遅れて翌朝に動くことがある。
-    # 直近20時間以内に番組を作っていれば、何もせず終わる（夜の動画は次の夕方の回に入れるため）。
+    # 直近20時間以内に番組を作っていれば、何もせず終わる（その後の動画は翌日深夜の回に入れるため）。
     if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and state.get("last_collect_at"):
         since = now_jst - dt.datetime.fromisoformat(state["last_collect_at"])
         if since < dt.timedelta(hours=20):
