@@ -11,6 +11,21 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
     <item>
+      <title>12/5 急落に動じない価値の見極め方と長期投資の知恵</title>
+      <description>2026年12月5日配信の動画4本を整理。ウォーレン・バフェット氏の教えや中国のデフレ輸出懸念、エーアイ半導体の実需、そして堅実な増配株戦略まで、相場の急変に惑わされないための視点を解説します。
+
+取り上げた動画:
+・楽待 RAKUMACHI「【増配株の時代】23年ガチホで配当33倍も!? コロナでも黒字の企業を探せ／資金が少なくても配当を狙うワケ／「減配しない」宣言が増えている？《Ricky×野沢春日・個人投資家インタビュー・後編》」 https://www.youtube.com/watch?v=uIFi1B31INI
+・izumidaizm「【バフェット追悼】最後に残した教え「価格は払うもの、価値は手に入れるもの」名言で相場の荒波をどう乗り越える？投資の神様の株主への手紙・逆張り・S&amp;P500・長期保有を元機関投資家と考える」 https://www.youtube.com/watch?v=U_SU3Ro-Tdw
+・いけがみ「【負債50兆円】中国のデフレ輸出が日本株と米国株に飛び火する可能性。中国バブル崩壊によって今後日米の株式市場に起きることを徹底解説」 https://www.youtube.com/watch?v=xteupTITHwo
+・楽待 RAKUMACHI「【AIの異常な進化】株価急落は「過剰反応」半導体はまだ足りない／リーマン予想解読の衝撃...世界崩壊のリスクとは／データセンター規制でもAI需要は続く《大川智弘の「不惑のマーケット」ゲスト：今井翔太》」 https://www.youtube.com/watch?v=kglgPswMB9Y</description>
+      <pubDate>Sun, 06 Dec 2026 01:22:00 +0900</pubDate>
+      <guid isPermaLink="false">ep-20261206-0122</guid>
+      <enclosure url="https://github.com/roak999/yt-podcast/releases/download/ep-20261206-0122/ep-20261206-0122.mp3" length="14580223" type="audio/mpeg"/>
+      <itunes:duration>00:30:22</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12/4 日経急落の背景と2027年株価予想</title>
       <description>2026年12月4日配信の動画6本を整理。オープンエーアイの報道を契機とした日経平均1665円安の背景や需給動向、著名アナリストによる2027年の株価予想、注目銘柄の分析まで要点をわかりやすく解説します。
 
@@ -190,20 +205,6 @@
       <guid isPermaLink="false">ep-20261125-2307</guid>
       <enclosure url="https://github.com/roak999/yt-podcast/releases/download/ep-20261125-2307/ep-20261125-2307.mp3" length="13805121" type="audio/mpeg"/>
       <itunes:duration>00:28:45</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>11/24 エヌビディア急反発とAI相場の行方を３つの視点から検証</title>
-      <description>2026年11月24日の投資情報まとめ。エヌビディアのCEO復帰報道による日米株価の急反発を受け、ユーチューバー3名の解説を比較します。自律反発に過ぎないとする慎重論、AIバブル終焉と国際分散投資を提唱する見方、日本株の攻めと守りの戦略やNISA積立の継続を勧める意見など、今後の立ち回り方を整理します。
-
-取り上げた動画:
-・朝倉慶のASK1「2026年11月24日【日経平均大幅高　NVDA・ファンCEOが戻った一日　】（市況放送【毎日配信】）」 https://www.youtube.com/watch?v=Mpv7qAI24wk
-・バフェット太郎「【騙し上げ】年末まで株高続く　反発は一時的」 https://www.youtube.com/watch?v=hAqJdJqlRu8
-・いけがみ【元メガバンク機関投資家】「【緊急解説】この上昇は本物か？NVIDIAのフアンCEO復帰で株価急反発！日米の株式市場が今後どうなるのか徹底解説します」 https://www.youtube.com/watch?v=Bj9jp4xSa5Q</description>
-      <pubDate>Tue, 24 Nov 2026 21:50:58 +0900</pubDate>
-      <guid isPermaLink="false">ep-20261124-2150</guid>
-      <enclosure url="https://github.com/roak999/yt-podcast/releases/download/ep-20261124-2150/ep-20261124-2150.mp3" length="16094731" type="audio/mpeg"/>
-      <itunes:duration>00:33:31</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
