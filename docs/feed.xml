@@ -11,6 +11,20 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
     <item>
+      <title>12/6 AIの地殻変動と揺らぐ週明け相場</title>
+      <description>2026年12月6日配信の3本を特集。AIが数学の難問を証明した衝撃から、米雇用統計の悪化や大手テック企業の悪材料を受けた週明け相場の警戒感、年末ラリーの可能性まで、元機関投資家や人気配信者の多角的な視点を整理します。
+
+取り上げた動画:
+・izumidaizm「【リーマン予想問題】Claudeが160年人類が解けなかった問題を6週間で証明？人類が読めない1700万行｜Lean｜人間が後工程を処理する「AI 2.0」とは【元機関投資家が解説】」 https://www.youtube.com/watch?v=5m0Nh082xh0
+・株投ハタチャンネル「12月6日(日）週明けの相場予想。AI・半導体関連銘柄を中心に荒い値動きか？」 https://www.youtube.com/watch?v=nfqRM3wo2vE
+・いけがみ「【相場解説】日米の同時利上げで今後株式市場に何が起きるのか。FOMC・日銀会合を前に個人投資家がやるべきの準備【配信日12/6】」 https://www.youtube.com/watch?v=r5k4HumFn_k</description>
+      <pubDate>Mon, 07 Dec 2026 01:16:46 +0900</pubDate>
+      <guid isPermaLink="false">ep-20261207-0116</guid>
+      <enclosure url="https://github.com/roak999/yt-podcast/releases/download/ep-20261207-0116/ep-20261207-0116.mp3" length="15455913" type="audio/mpeg"/>
+      <itunes:duration>00:32:11</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12/5 急落に動じない価値の見極め方と長期投資の知恵</title>
       <description>2026年12月5日配信の動画4本を整理。ウォーレン・バフェット氏の教えや中国のデフレ輸出懸念、エーアイ半導体の実需、そして堅実な増配株戦略まで、相場の急変に惑わされないための視点を解説します。
 
@@ -190,21 +204,6 @@
       <guid isPermaLink="false">ep-20261126-1947</guid>
       <enclosure url="https://github.com/roak999/yt-podcast/releases/download/ep-20261126-1947/ep-20261126-1947.mp3" length="12336901" type="audio/mpeg"/>
       <itunes:duration>00:25:42</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>11/25 1633円安の急落相場とAI株の行方・新NISAの立ち回り</title>
-      <description>2026年11月25日の株式市場は日経平均が1633円安と大幅下落。AI・半導体株の急落と資金シフトが起きる中、本エピソードでは4本の動画から相場の現在地、個人投資家が陥りやすい心理の罠、新NISAでの長期運用の原則を解説します。波乱の相場で冷静な判断を下すためのヒントをお届けします。
-
-取り上げた動画:
-・株投ハタチャンネル「11月25日(水）日経平均は1633円安。前日の米ハイテク株安を受け、AI・半導体株が再び売られ、高値からの下落率が7割を超えた銘柄が続出した。」 https://www.youtube.com/watch?v=JUJcrx937hQ
-・朝倉慶のASK1「2026年11月25日【ファンCEO復帰も先行き不安止まらず】（市況放送【毎日配信】）」 https://www.youtube.com/watch?v=_PcIGc_rl08
-・楽待 RAKUMACHI「【新NISA】S&amp;P500やTOPIXとブレンドすべき？2027年も「オルカンだけ」でいい理由／「年初一括vs毎月積立て」の結論／NISAで利確・損切りは絶対NG《代田秀雄×水瀬ケンイチ》」 https://www.youtube.com/watch?v=SKUULUj2hLE
-・楽待 RAKUMACHI「【逆神】キオクシア・ソフトバンクG…AI半導体銘柄いつまで下がる？／なぜ個人投資家は損をしてしまうのか…「国宝」と学ぶ大衆心理のワナ《イズミダイズム・泉田良輔×岐阜暴威×竹田えみり》」 https://www.youtube.com/watch?v=oS1GdADPfS8</description>
-      <pubDate>Wed, 25 Nov 2026 23:07:51 +0900</pubDate>
-      <guid isPermaLink="false">ep-20261125-2307</guid>
-      <enclosure url="https://github.com/roak999/yt-podcast/releases/download/ep-20261125-2307/ep-20261125-2307.mp3" length="13805121" type="audio/mpeg"/>
-      <itunes:duration>00:28:45</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
