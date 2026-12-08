@@ -110,9 +110,25 @@
     "6AAgz1CG0Bo": "2026-12-08",
     "ebC9sFJSRFc": "2026-12-08",
     "9ZUbEHzfnJM": "2026-12-08",
-    "StXDrBacgec": "2026-12-08"
+    "StXDrBacgec": "2026-12-08",
+    "MOKgrEzdyQY": "2026-12-08",
+    "1KLgkZPfqnE": "2026-12-09",
+    "XXktd9h2TDo": "2026-12-09",
+    "7uDqsHKiswU": "2026-12-09",
+    "gn5C6YfPUE0": "2026-12-09"
   },
   "episodes": [
+    {
+      "tag": "ep-20261209-0116",
+      "guid": "ep-20261209-0116",
+      "title": "12/8 AI相場の異変とディフェンシブシフト！構造変化を見抜く投資術",
+      "day": "2026-12-08",
+      "description": "エヌビディアの調査やオープンエーアイの成長鈍化報道で揺れる市場を徹底解説。ハイテク株からディフェンシブ株や現物資産へとお金が向かう仕組み、取引所のルール変更が与える影響、さらにサイバー攻撃リスクに備える防衛策まで、変化する投資環境を賢く生き抜くポイントをまとめます。\n\n取り上げた動画:\n・朝倉慶のASK1「2026年12月8日【「エヌビディアの霧」と「金利上昇の壁」】（市況放送【毎日配信】）」 https://www.youtube.com/watch?v=1KLgkZPfqnE\n・izumidaizm「【ディフェンシブ株】キオクシア6割安・ソフトバンクG半値なのにライオンは3割高、なぜ？AI半導体から逃げたお金はどこへ向かったのか？熱狂の裏で考える仕込み時【元機関投資家が解説】」 https://www.youtube.com/watch?v=XXktd9h2TDo\n・いけがみ「【ゴールド暴落は意図的？】大暴落からなぜ金は急反発したのか。有事の金が効かなかった本当の理由と、新NISA・日本株・米国株に起きることを投資銀行出身が徹底解説します」 https://www.youtube.com/watch?v=7uDqsHKiswU\n・楽待 RAKUMACHI「【サイバー攻撃】2027年日本を襲う最悪シナリオ…世界は金融リセットへ？／銀行、株、債券は無価値に？「AIハッキング」が壊す資本主義の前提《ホワイトハッカー田中悠斗×JPYC岡部典孝×長嶋修》」 https://www.youtube.com/watch?v=gn5C6YfPUE0",
+      "pub_date": "Wed, 09 Dec 2026 01:16:58 +0900",
+      "url": "https://github.com/roak999/yt-podcast/releases/download/ep-20261209-0116/ep-20261209-0116.mp3",
+      "bytes": 14422995,
+      "duration": "00:30:02"
+    },
     {
       "tag": "ep-20261208-0116",
       "guid": "ep-20261208-0116",
@@ -255,18 +271,7 @@
       "url": "https://github.com/roak999/yt-podcast/releases/download/ep-20261129-0212/ep-20261129-0212.mp3",
       "bytes": 12733165,
       "duration": "00:26:31"
-    },
-    {
-      "tag": "ep-20261127-1737",
-      "guid": "ep-20261127-1737",
-      "title": "11/27 株価急騰とAI相場の転換点・生き残る投資戦略",
-      "day": "2026-11-27",
-      "description": "2026年11月27日公開の動画4本をピックアップ。日経平均大幅高の背景にある需給改善、半導体株調整の裏側と次なる投資テーマ、ボラティリティの高い相場で生き残るための資産管理術を解説します。\n\n取り上げた動画:\n・朝倉慶のASK1「2026年11月27日　株 年末年始高へ　【社会主義をやめよう】【朝倉慶の株式投資・株式相場解説】」 https://www.youtube.com/watch?v=rJRNZT76ksM\n・朝倉慶のASK1「2026年11月27日　AI・設備投資関連の今後と新テーマを考える【朝倉慶の株式投資・株式相場解説】」 https://www.youtube.com/watch?v=xcIaMPBZFHY\n・株投ハタチャンネル「11月27日（金）日経平均は1211円高。中間配当再投資の需給好転期待で直近売られ過ぎの業種や銘柄への買いが続いた。」 https://www.youtube.com/watch?v=ngu13Fc6_MY\n・楽待 RAKUMACHI「【朝倉慶×森永康平】2026年波乱の1年を振り返る／AI・半導体相場がもたらした「熱狂と試練」／投資家の勝敗を分けた要因は」 https://www.youtube.com/watch?v=KKPrac20zqU",
-      "pub_date": "Fri, 27 Nov 2026 17:37:33 +0900",
-      "url": "https://github.com/roak999/yt-podcast/releases/download/ep-20261127-1737/ep-20261127-1737.mp3",
-      "bytes": 15989884,
-      "duration": "00:33:18"
     }
   ],
-  "last_collect_at": "2026-12-08T01:14:36.942172+09:00"
+  "last_collect_at": "2026-12-09T01:14:19.696652+09:00"
 }
