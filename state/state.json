@@ -115,9 +115,26 @@
     "1KLgkZPfqnE": "2026-12-09",
     "XXktd9h2TDo": "2026-12-09",
     "7uDqsHKiswU": "2026-12-09",
-    "gn5C6YfPUE0": "2026-12-09"
+    "gn5C6YfPUE0": "2026-12-09",
+    "y-Z810iWF5E": "2026-12-09",
+    "LGumU6Un2nA": "2026-12-09",
+    "Q0aUoQZ3Opo": "2026-12-10",
+    "ZbhQ9EGRdJw": "2026-12-10",
+    "4q3WIkKffGU": "2026-12-10",
+    "ycC4fMCAIf8": "2026-12-10"
   },
   "episodes": [
+    {
+      "tag": "ep-20261210-0120",
+      "guid": "ep-20261210-0120",
+      "title": "12/9 半導体急落とAI相場の変調、年末の資産総点検",
+      "day": "2026-12-09",
+      "description": "2026年12月9日配信の投資動画4本を整理。半導体株の急落やオープンエーアイの成長鈍化懸念で荒れる市場環境の分析から、資金シフトの動き、年末に向けたニーサやイデコの注意点まで分かりやすく解説します。\n\n取り上げた動画:\n・株投ハタチャンネル「12月9日（水）日経平均は657円安。TOPIXの200日線は、わずかながら右肩下がりへ変化。不安定なAI関連　下値支えるソフトウエア関連。」 https://www.youtube.com/watch?v=Q0aUoQZ3Opo\n・90SecondsJP「900 SECONDS【AI相場の最大の弱点が露呈!? OpenAIの成長鈍化が引き起こす負の連鎖】」 https://www.youtube.com/watch?v=ZbhQ9EGRdJw\n・朝倉慶のASK1「2026年12月9日【日経平均反落　半導体株安止まらず】（市況放送【毎日配信】）」 https://www.youtube.com/watch?v=4q3WIkKffGU\n・izumidaizm「【年末のお金の棚卸し】NISA・iDeCoの期限と“落とし穴“｜年内のNISAは12月28日まで!?枠も損も来年に繰り越せない｜今年動くか来年でいいか!?【元機関投資家×ファンドアナリストが解説】」 https://www.youtube.com/watch?v=ycC4fMCAIf8",
+      "pub_date": "Thu, 10 Dec 2026 01:20:25 +0900",
+      "url": "https://github.com/roak999/yt-podcast/releases/download/ep-20261210-0120/ep-20261210-0120.mp3",
+      "bytes": 14362683,
+      "duration": "00:29:55"
+    },
     {
       "tag": "ep-20261209-0116",
       "guid": "ep-20261209-0116",
@@ -260,18 +277,7 @@
       "url": "https://github.com/roak999/yt-podcast/releases/download/ep-20261129-1725/ep-20261129-1725.mp3",
       "bytes": 8600570,
       "duration": "00:17:54"
-    },
-    {
-      "tag": "ep-20261129-0212",
-      "guid": "ep-20261129-0212",
-      "title": "11/28 AIバブル崩壊リスクと米国株の行方",
-      "day": "2026-11-28",
-      "description": "2026年11月28日配信の2本の動画から、AIバブル崩壊が米国経済や株価に与える影響、見えにくい借金や電力不足といった構造リスク、今後の資産運用の考え方を解説します。\n\n取り上げた動画:\n・バフェット太郎「【終末】AIバブル崩壊で　米経済は景気後退り」 https://www.youtube.com/watch?v=o2pWkorzQQA\n・いけがみ【元メガバンク機関投資家】「【新たな違和感】AIバブル崩壊はアメリカによって阻止できるのか？激変する株式市場であなたのお金に今後起こること」 https://www.youtube.com/watch?v=XRpU4DsHeKA",
-      "pub_date": "Sun, 29 Nov 2026 02:12:41 +0900",
-      "url": "https://github.com/roak999/yt-podcast/releases/download/ep-20261129-0212/ep-20261129-0212.mp3",
-      "bytes": 12733165,
-      "duration": "00:26:31"
     }
   ],
-  "last_collect_at": "2026-12-09T01:14:19.696652+09:00"
+  "last_collect_at": "2026-12-10T01:14:02.855155+09:00"
 }
