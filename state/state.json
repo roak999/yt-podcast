@@ -121,9 +121,26 @@
     "Q0aUoQZ3Opo": "2026-12-10",
     "ZbhQ9EGRdJw": "2026-12-10",
     "4q3WIkKffGU": "2026-12-10",
-    "ycC4fMCAIf8": "2026-12-10"
+    "ycC4fMCAIf8": "2026-12-10",
+    "0ZuDhVoojYE": "2026-12-10",
+    "PVwps4W-1EM": "2026-12-11",
+    "MHzRZiQeFMs": "2026-12-11",
+    "Oxywp_BWfaY": "2026-12-11",
+    "fYOAzn_l2Rg": "2026-12-11",
+    "w6YsrgKfCvo": "2026-12-11"
   },
   "episodes": [
+    {
+      "tag": "ep-20261211-0119",
+      "guid": "ep-20261211-0119",
+      "title": "12/10 12月10日配信まとめ 米FOMC後の相場とAI半導体株の行方",
+      "day": "2026-12-10",
+      "description": "2026年12月10日に配信された5本の投資動画を解説。米利上げ後の市場の反応や、波乱が続くAI・半導体株の展望、内需・ディフェンシブ株へのシフトなど、個人投資家が知っておくべきポイントを分かりやすくまとめています。\n\n取り上げた動画:\n・株投ハタチャンネル「12月10日（木）日経平均は459円高と反発。米FOMCは玉虫色。好チャート内需関連銘柄をご紹介。」 https://www.youtube.com/watch?v=PVwps4W-1EM\n・楽待 RAKUMACHI「【大川智宏×エミン】吹き飛んだAIバブル…テック株はまだ終わらない？／2027年日本株の主役／防衛・ゲーム・商社／狂った半導体サイクル／セリングクライマックスは近い？《大川智宏のX倍テーマを探せ！③》」 https://www.youtube.com/watch?v=MHzRZiQeFMs\n・izumidaizm「【JR東日本】AI半導体相場が厳しい今、ディフェンシブ株の“守り“になるか!?｜営業利益13.6%増で通期を上方修正、ただし運賃は自由に上げられない｜守りで選ぶか成長で選ぶか!?【元機関投資家が解説】」 https://www.youtube.com/watch?v=Oxywp_BWfaY\n・いけがみ「【S&P500・オルカン】AIの勝ち組が“消える側”に？S&P500の8割が消えるという167ページの予言と日米株のこれからを投資銀行出身が徹底解説」 https://www.youtube.com/watch?v=fYOAzn_l2Rg\n・朝倉慶のASK1「2026年12月10日【FOMC通過　イベント続く１２月】（市況放送【毎日配信】）」 https://www.youtube.com/watch?v=w6YsrgKfCvo",
+      "pub_date": "Fri, 11 Dec 2026 01:19:04 +0900",
+      "url": "https://github.com/roak999/yt-podcast/releases/download/ep-20261211-0119/ep-20261211-0119.mp3",
+      "bytes": 13470661,
+      "duration": "00:28:03"
+    },
     {
       "tag": "ep-20261210-0120",
       "guid": "ep-20261210-0120",
@@ -266,18 +283,7 @@
       "url": "https://github.com/roak999/yt-podcast/releases/download/ep-20261130-1737/ep-20261130-1737.mp3",
       "bytes": 9594945,
       "duration": "00:19:59"
-    },
-    {
-      "tag": "ep-20261129-1725",
-      "guid": "ep-20261129-1725",
-      "title": "11/29 ゲーム株好調の理由と任天堂の来年への期待",
-      "day": "2026-11-29",
-      "description": "2026年11月29日配信の今回は、楽待の動画から主要ゲーム株の業績好調の背景を解説します。デジタル化やAI活用による収益構造の変化、メモリ価格の影響、そして任天堂の来年に向けた展望について専門家の見解をまとめました。\n\n取り上げた動画:\n・楽待 RAKUMACHI「【ゲーム株】任天堂は来年チャンス!?「Switch 2」発売3年目の本気とは／ソニー・バンダイナムコ・コナミ・カプコンも絶好調！株価上昇どこまで続く？《ちょる子×ナカイド×ゆず》」 https://www.youtube.com/watch?v=CDG8-QrYgN8",
-      "pub_date": "Sun, 29 Nov 2026 17:25:44 +0900",
-      "url": "https://github.com/roak999/yt-podcast/releases/download/ep-20261129-1725/ep-20261129-1725.mp3",
-      "bytes": 8600570,
-      "duration": "00:17:54"
     }
   ],
-  "last_collect_at": "2026-12-10T01:14:02.855155+09:00"
+  "last_collect_at": "2026-12-11T01:14:16.904133+09:00"
 }
