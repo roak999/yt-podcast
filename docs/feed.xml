@@ -11,6 +11,21 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
     <item>
+      <title>12/11 日経平均2000円超安とAI投資への懸念</title>
+      <description>2026年12月11日配信の動画4本を整理。日経平均が一時2,000円超下落する波乱相場の中、エフアールビーのタカ派姿勢や英データセンター建設中止が招いたAI関連株の急落、内需・ディフェンシブ株の動きと今後の対処法を解説します。
+
+取り上げた動画:
+・朝倉慶のASK1「2027年12月11日　FRBタカ派を嫌気　日本株は安すぎる！【朝倉慶の株式投資・株式相場解説】」 https://www.youtube.com/watch?v=oDGCnjtGMrY
+・株投ハタチャンネル「12月11日(金）日経平均株価は2249円安の5万7564円と2週間ぶりの安値。強まるAI不信。TOPIXの200日線は右肩下がりへ。」 https://www.youtube.com/watch?v=c8_2nbFAZX4
+・izumidaizm「【関西電力】「ディフェンシブ株は安全」は本当か!?2桁増収でも営業利益69.9%減｜電気料金に遅れて反映される燃料費が利益を削る｜守りになるかならないか!?【元機関投資家が解説】」 https://www.youtube.com/watch?v=61vpkiVbRJ4
+・朝倉慶のASK1「2026年12月11日【日経平均大幅安　悲観の連鎖どこまで続く】（市況放送【毎日配信】）」 https://www.youtube.com/watch?v=Q9oXtmLWUgY</description>
+      <pubDate>Sat, 12 Dec 2026 01:17:23 +0900</pubDate>
+      <guid isPermaLink="false">ep-20261212-0117</guid>
+      <enclosure url="https://github.com/roak999/yt-podcast/releases/download/ep-20261212-0117/ep-20261212-0117.mp3" length="14826158" type="audio/mpeg"/>
+      <itunes:duration>00:30:53</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12/10 12月10日配信まとめ 米FOMC後の相場とAI半導体株の行方</title>
       <description>2026年12月10日に配信された5本の投資動画を解説。米利上げ後の市場の反応や、波乱が続くAI・半導体株の展望、内需・ディフェンシブ株へのシフトなど、個人投資家が知っておくべきポイントを分かりやすくまとめています。
 
@@ -199,18 +214,6 @@
       <guid isPermaLink="false">ep-20261130-2326</guid>
       <enclosure url="https://github.com/roak999/yt-podcast/releases/download/ep-20261130-2326/ep-20261130-2326.mp3" length="11318139" type="audio/mpeg"/>
       <itunes:duration>00:23:34</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>11/30 日経平均6万円回復とTOPIX5棒抜き 12月相場への備え</title>
-      <description>2026年11月30日放送。11月最終日に日経平均が6万円台を回復し、TOPIXも力強い動きを見せました。急反発の背景にあるテクニカル分析や、分散投資の効果、そして12月の薄商いに向けた注意点を解説します。
-
-取り上げた動画:
-・株投ハタチャンネル「11月30日（月）日経平均終値は1359円高の60070円。5日線は右肩上がりに変化し、日足チャートは右肩上がりに変化。TOPIXは25日線を上抜く。」 https://www.youtube.com/watch?v=R8Em5BOBPuE</description>
-      <pubDate>Mon, 30 Nov 2026 17:37:57 +0900</pubDate>
-      <guid isPermaLink="false">ep-20261130-1737</guid>
-      <enclosure url="https://github.com/roak999/yt-podcast/releases/download/ep-20261130-1737/ep-20261130-1737.mp3" length="9594945" type="audio/mpeg"/>
-      <itunes:duration>00:19:59</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
