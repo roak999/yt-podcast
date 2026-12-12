@@ -11,6 +11,19 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
     <item>
+      <title>12/12 AI相場の調整は好機か？長期トレンドと企業選別</title>
+      <description>2026年12月12日配信の2本の動画から、足元のハイテク株調整の背景と中長期の投資戦略を解説。共通する長期成長トレンドへの見方と着眼点の違いを整理します。
+
+取り上げた動画:
+・楽待 RAKUMACHI「【楽待IRセミナー】上場企業4社が語る「成長戦略」／大川智宏が読む最新マーケット《ブロードエンタープライズ・Sun Asterisk・Zenken・M&amp;Aロイヤルアドバイザリー／進行：堤友香》」 https://www.youtube.com/watch?v=SBSmQOy9CqM
+・いけがみ「【中間選挙後の異変】なぜ株価が戻らないのか？日本株、米国株で今何が起きているのか、個人投資家は今後どう戦えばいいのかを元機関投資家が徹底解説します」 https://www.youtube.com/watch?v=kHzQgKVCzXM</description>
+      <pubDate>Sun, 13 Dec 2026 01:26:30 +0900</pubDate>
+      <guid isPermaLink="false">ep-20261213-0126</guid>
+      <enclosure url="https://github.com/roak999/yt-podcast/releases/download/ep-20261213-0126/ep-20261213-0126.mp3" length="14397631" type="audio/mpeg"/>
+      <itunes:duration>00:29:59</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12/11 日経平均2000円超安とAI投資への懸念</title>
       <description>2026年12月11日配信の動画4本を整理。日経平均が一時2,000円超下落する波乱相場の中、エフアールビーのタカ派姿勢や英データセンター建設中止が招いたAI関連株の急落、内需・ディフェンシブ株の動きと今後の対処法を解説します。
 
@@ -198,22 +211,6 @@
       <guid isPermaLink="false">ep-20261201-1725</guid>
       <enclosure url="https://github.com/roak999/yt-podcast/releases/download/ep-20261201-1725/ep-20261201-1725.mp3" length="10504068" type="audio/mpeg"/>
       <itunes:duration>00:21:52</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>11/30 週明け日経6万円回復期待とCEOリスク徹底分析</title>
-      <description>2026年11月30日の投資情報をお届けします。日経平均の6万円回復やAI・半導体株の動向に加え、過去のデータから見る市場の底打ち、さらに大企業を揺るがす「CEOリスク」について5本の動画から読み解きます。
-
-取り上げた動画:
-・株投ハタチャンネル「2026年11月29日（日）週明けの相場予想。日経平均株価は6万円回復を試す展開か。AI・半導体株に「底打ち説」浮上。」 https://www.youtube.com/watch?v=-BIZf_s1ZdE
-・高田資産コンサル「【大底の3日後、投資家はまだ弱気だった】日経平均・S&amp;P500の反発を信じてよいのか？アンソロピック急反発、ブラックフライデー好調 #日経平均 #SP500 #アンソロピック #高田資産コンサル」 https://www.youtube.com/watch?v=dXp5luZuaak
-・いけがみ【元メガバンク機関投資家】「【相場解説】恐怖指数が1週間で30%急低下！過去36年で10回だけのサインと来週の日米株の見通し【配信日11/29】」 https://www.youtube.com/watch?v=zCK7yjOpgrI
-・朝倉慶のASK1「2026年11月30日【医薬品3社と過去言及2社】（市況放送【毎日配信】）」 https://www.youtube.com/watch?v=aICA-sYIOKY
-・楽待 RAKUMACHI「【NVIDIAの衝撃】米国株投資の「CEOリスク」徹底分析！トップ交代で株価はどう動く？／Tesla／Anthropic／Apple／Microsoft／Amazon《岡元兵八郎（ハッチ）×大川智宏》」 https://www.youtube.com/watch?v=vZu4YqmSIGI</description>
-      <pubDate>Mon, 30 Nov 2026 23:26:01 +0900</pubDate>
-      <guid isPermaLink="false">ep-20261130-2326</guid>
-      <enclosure url="https://github.com/roak999/yt-podcast/releases/download/ep-20261130-2326/ep-20261130-2326.mp3" length="11318139" type="audio/mpeg"/>
-      <itunes:duration>00:23:34</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
