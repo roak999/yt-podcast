@@ -135,9 +135,25 @@
     "Q9oXtmLWUgY": "2026-12-12",
     "L4Wio5d_a7o": "2026-12-12",
     "SBSmQOy9CqM": "2026-12-13",
-    "kHzQgKVCzXM": "2026-12-13"
+    "kHzQgKVCzXM": "2026-12-13",
+    "cePa_TKkJTQ": "2026-12-13",
+    "aH7fsqawyGI": "2026-12-13",
+    "tMfbOwnA-K0": "2026-12-14",
+    "nMeAb3kAX2s": "2026-12-14",
+    "u4hdshxxL2Q": "2026-12-14"
   },
   "episodes": [
+    {
+      "tag": "ep-20261214-0116",
+      "guid": "ep-20261214-0116",
+      "title": "12/13 金利上昇と調整相場！日米の節目で個人投資家はどう動くべきか",
+      "day": "2026-12-13",
+      "description": "2026年12月13日配信の投資YouTube動画3本を要約。日米の金利上昇や年末の調整局面を迎える中、新NISAの積立をどうすべきか、個別株やキャッシュの管理法について、専門家たちの見立てと投資戦略を分かりやすく整理します。\n\n取り上げた動画:\n・株投ハタチャンネル「12月13日（日）先週末の相場状況と週明けの相場予想。損益通算の売りは続く。14倍台のPERに注目！」 https://www.youtube.com/watch?v=tMfbOwnA-K0\n・izumidaizm「【金利上昇】含み益が減り続ける今、新NISAの積立は続けていいのか!?｜FRBは0.25%利上げ、日銀も1.5%へ引き上げ報道｜積立だけか現金・債券も持つか!?【元機関投資家が解説】」 https://www.youtube.com/watch?v=nMeAb3kAX2s\n・いけがみ「暴落か上昇か？日米市場のシナリオ別・投資戦略！機関投資家の視点【配信日12/13】」 https://www.youtube.com/watch?v=u4hdshxxL2Q",
+      "pub_date": "Mon, 14 Dec 2026 01:16:47 +0900",
+      "url": "https://github.com/roak999/yt-podcast/releases/download/ep-20261214-0116/ep-20261214-0116.mp3",
+      "bytes": 14485781,
+      "duration": "00:30:10"
+    },
     {
       "tag": "ep-20261213-0126",
       "guid": "ep-20261213-0126",
@@ -280,18 +296,7 @@
       "url": "https://github.com/roak999/yt-podcast/releases/download/ep-20261202-1512/ep-20261202-1512.mp3",
       "bytes": 12633930,
       "duration": "00:26:19"
-    },
-    {
-      "tag": "ep-20261201-1725",
-      "guid": "ep-20261201-1725",
-      "title": "12/1 12月相場の反転期待と年末の節税・新ニーサ活用戦略",
-      "day": "2026-12-01",
-      "description": "2026年12月1日相場の解説。日経平均やトピックスの移動平均線を巡る攻防、半導体銘柄などの二極化、年末の節税売りと新ニーサ成長投資枠を活用した売買戦略について解説します。\n\n取り上げた動画:\n・株投ハタチャンネル「12月1日（火）日経平均は285円高。引けで25日線上抜けず。TOPIXは25日線上抜き、200日線に接近、しっかり。」 https://www.youtube.com/watch?v=7nH6khPkX6Q",
-      "pub_date": "Tue, 01 Dec 2026 17:25:18 +0900",
-      "url": "https://github.com/roak999/yt-podcast/releases/download/ep-20261201-1725/ep-20261201-1725.mp3",
-      "bytes": 10504068,
-      "duration": "00:21:52"
     }
   ],
-  "last_collect_at": "2026-12-13T01:14:41.067268+09:00"
+  "last_collect_at": "2026-12-14T01:14:16.433628+09:00"
 }
