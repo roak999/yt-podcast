@@ -11,6 +11,23 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
     <item>
+      <title>12/14 日経平均大幅反発と金利・中東情勢の読み解き</title>
+      <description>12月14日の市場は日経平均が1,100円を超える急反発を記録しました。本日は、中小型株の投資戦略、新NISAの指数選びや60代の資産運用、そして中東情勢と債券金利の動向について6本の動画から詳しく解説します。
+
+取り上げた動画:
+・楽待 RAKUMACHI「【配当性向50％へ】楽待（6037）、1株16円→40円に大幅増配／kenmo流！中小型株の見極め術／無配の成長株投資は機会損失か？／四半期決算の深掘りポイント発見法《kenmo×佐田志歩×藤江良》」 https://www.youtube.com/watch?v=-PG75pxhdF0
+・株投ハタチャンネル「12月14日（月）日経平均は1118円高。前週末の米株高や日銀短観や原油安などが追い風となった。」 https://www.youtube.com/watch?v=2-_DQeGnKwg
+・楽待 RAKUMACHI「【風間トオルのお金事情】60歳でNISA開始、資産ポートフォリオ大公開／定期預金が6割？インフレ負けリスクをプロが診断／60代の資産運用は株の積立投資じゃ足りない／債券の隠れリスク《堤友香・中村仁①》」 https://www.youtube.com/watch?v=slU45W56IS4
+・izumidaizm「【オルカン】積立投資本当に「オルカン」が最適解？｜あなたのつみたてNISAは大丈夫？本当のインデックス投資の考え方｜1本で行くか組み合わせるか!?【元機関投資家×ファンドアナリストが解説】」 https://www.youtube.com/watch?v=IEKDY0pDeF0
+・朝倉慶のASK1「2026年12月14日【日経平均急反発　気になる債券高　金利低下の意味】（市況放送【毎日配信】）」 https://www.youtube.com/watch?v=FJSA7KFH6f8
+・楽待 RAKUMACHI「【年内に最悪シナリオか】トランプ氏はイランへ最後の一撃を狙う／ネタニヤフ退陣、アイゼンコット新首相は慎重派／イラン体制は1978年の革命前と同じ型の危機《元駐イラン大使・齊藤貢》」 https://www.youtube.com/watch?v=sY3TMB94PSg</description>
+      <pubDate>Tue, 15 Dec 2026 01:28:40 +0900</pubDate>
+      <guid isPermaLink="false">ep-20261215-0128</guid>
+      <enclosure url="https://github.com/roak999/yt-podcast/releases/download/ep-20261215-0128/ep-20261215-0128.mp3" length="12656957" type="audio/mpeg"/>
+      <itunes:duration>00:26:22</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12/13 金利上昇と調整相場！日米の節目で個人投資家はどう動くべきか</title>
       <description>2026年12月13日配信の投資YouTube動画3本を要約。日米の金利上昇や年末の調整局面を迎える中、新NISAの積立をどうすべきか、個別株やキャッシュの管理法について、専門家たちの見立てと投資戦略を分かりやすく整理します。
 
@@ -198,21 +215,6 @@
       <guid isPermaLink="false">ep-20261202-1729</guid>
       <enclosure url="https://github.com/roak999/yt-podcast/releases/download/ep-20261202-1729/ep-20261202-1729.mp3" length="13036376" type="audio/mpeg"/>
       <itunes:duration>00:27:09</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>12/2 日米利上げとAIバブルの行方、そして高配当株投資の魅力</title>
-      <description>2026年12月2日の投資情報をデイリーでまとめます。AIバブル崩壊のリスクや日米のダブル利上げ見通し、長期のインカムゲイン投資について分かりやすく解説します。
-
-取り上げた動画:
-・バフェット太郎「【危険】AIバブル崩壊で韓国株暴落　集中と借金のリスク」 https://www.youtube.com/watch?v=UiyRSrKFYfs
-・朝倉慶のASK1「2026年12月1日【日経平均続伸　AIの借金が和らいだ1日】（市況放送【毎日配信】）」 https://www.youtube.com/watch?v=tHmsUy7IcJU
-・いけがみ【元メガバンク機関投資家】「【12月が分岐点】日米ダブル利上げで株式市場はどうなる？市場がまだ気づいていない「1月」と「借金」のリスクを徹底開設します」 https://www.youtube.com/watch?v=Rhn1MYUF8_I
-・楽待 RAKUMACHI「【配当金生活】氷河期激務サラリーマンが、年収300万円から「年配当800万円」でFIRE！増配株の魅力とは／暴落もダメージが少ないインカムゲインの魅力《Ricky×野沢春日・個人投資家インタビュー》」 https://www.youtube.com/watch?v=Mxrnv1rUk0o</description>
-      <pubDate>Wed, 02 Dec 2026 15:12:42 +0900</pubDate>
-      <guid isPermaLink="false">ep-20261202-1512</guid>
-      <enclosure url="https://github.com/roak999/yt-podcast/releases/download/ep-20261202-1512/ep-20261202-1512.mp3" length="12633930" type="audio/mpeg"/>
-      <itunes:duration>00:26:19</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
