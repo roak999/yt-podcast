@@ -11,6 +11,20 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
     <item>
+      <title>12/15 株安と利上げ局面の行方と年末相場</title>
+      <description>2026年12月15日配信の動画3本を解説。日米の金利動向や景気懸念、年末の節税売り、AIデータセンターの資金調達環境まで、先行きを見極める視点を整理します。
+
+取り上げた動画:
+・株投ハタチャンネル「12月15日（火）日経平均は485円安。米株安から半導体関連や銀行株などが売られた一方で、幕間つなぎで小型グロース株の一角が買われた。」 https://www.youtube.com/watch?v=pC_FPmlw0kM
+・いけがみ「【異常事態】株が下がる中、日米がそろって利上げする本当の理由。借金が生む「株価のブーム」と、その先の暴落への備え方を投資銀行出身が徹底解説」 https://www.youtube.com/watch?v=BJ-hCyf1jSU
+・朝倉慶のASK1「2026年12月15日【FRBの利上げとAIデータセンターの選別】（市況放送【毎日配信】）」 https://www.youtube.com/watch?v=2TWTMWUNUgo</description>
+      <pubDate>Wed, 16 Dec 2026 01:47:54 +0900</pubDate>
+      <guid isPermaLink="false">ep-20261216-0147</guid>
+      <enclosure url="https://github.com/roak999/yt-podcast/releases/download/ep-20261216-0147/ep-20261216-0147.mp3" length="15394094" type="audio/mpeg"/>
+      <itunes:duration>00:32:04</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12/14 日経平均大幅反発と金利・中東情勢の読み解き</title>
       <description>12月14日の市場は日経平均が1,100円を超える急反発を記録しました。本日は、中小型株の投資戦略、新NISAの指数選びや60代の資産運用、そして中東情勢と債券金利の動向について6本の動画から詳しく解説します。
 
@@ -202,19 +216,6 @@
       <guid isPermaLink="false">ep-20261203-1728</guid>
       <enclosure url="https://github.com/roak999/yt-podcast/releases/download/ep-20261203-1728/ep-20261203-1728.mp3" length="7721799" type="audio/mpeg"/>
       <itunes:duration>00:16:05</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>12/2 日経平均5日続伸と信用買い残減！底入れサインと戻り相場の見通し</title>
-      <description>2026年12月2日の日本株市場について2本の動画を解説します。日経平均が5日続伸し25日移動平均線を上回る中、信用買い残の減少による底入れサインや、AI半導体株の復活とTOPIX優位の展開など、専門家の見解を比較して投資戦略を整理します。
-
-取り上げた動画:
-・株投ハタチャンネル「12月2日(水）日経平均は276円高。33営業日ぶりに終値で25日線上抜く。TOPIXは終値で200日線上抜く。信用買い残の急減も好材料。」 https://www.youtube.com/watch?v=KE5C4dzxl8Y
-・朝倉慶のASK1「2026年12月2日【日経平均5日続伸　円安止まらず】（市況放送【毎日配信】）」 https://www.youtube.com/watch?v=VthmzZVIbuo</description>
-      <pubDate>Wed, 02 Dec 2026 17:29:26 +0900</pubDate>
-      <guid isPermaLink="false">ep-20261202-1729</guid>
-      <enclosure url="https://github.com/roak999/yt-podcast/releases/download/ep-20261202-1729/ep-20261202-1729.mp3" length="13036376" type="audio/mpeg"/>
-      <itunes:duration>00:27:09</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
