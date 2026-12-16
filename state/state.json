@@ -151,9 +151,25 @@
     "RNK6gjgnQQM": "2026-12-15",
     "pC_FPmlw0kM": "2026-12-16",
     "BJ-hCyf1jSU": "2026-12-16",
-    "2TWTMWUNUgo": "2026-12-16"
+    "2TWTMWUNUgo": "2026-12-16",
+    "K2yaBdd2lBc": "2026-12-16",
+    "5MRgSsFqYdQ": "2026-12-16",
+    "CF5cLf3m_FE": "2026-12-17",
+    "C5pPJRO9a7I": "2026-12-17",
+    "u4TrXuhgLl8": "2026-12-17"
   },
   "episodes": [
+    {
+      "tag": "ep-20261217-0118",
+      "guid": "ep-20261217-0118",
+      "title": "12/16 激変の年末相場と2027年こどもNISA",
+      "day": "2026-12-16",
+      "description": "2026年12月16日配信の投資動画3本を解説。一時1300円超急落後に反発した日経平均と162円台の歴史的円安、年末の需給悪化に対するプロの異なる見解を比較。さらに2027年開始のこどもNISAの誤解と注意点を整理します。\n\n取り上げた動画:\n・株投ハタチャンネル「12月16日（水）日経平均は165円安と続落。米中首脳会談の結果を好感し後場から半導体関連買われるも戻りは鈍い。金融株下げ続く。」 https://www.youtube.com/watch?v=CF5cLf3m_FE\n・朝倉慶のASK1「2026年12月16日【日経平均下値固め ドル円相場162円台】（市況放送【毎日配信】）」 https://www.youtube.com/watch?v=C5pPJRO9a7I\n・izumidaizm「【こどもNISA】非課税枠が600万円増えるは“勘違い“!?子ども本人の1800万円を前倒しで使う制度｜親の枠は1円も減らない｜始めるか親のNISAが先か!?【元機関投資家×ファンドアナリストが解説】」 https://www.youtube.com/watch?v=u4TrXuhgLl8",
+      "pub_date": "Thu, 17 Dec 2026 01:18:39 +0900",
+      "url": "https://github.com/roak999/yt-podcast/releases/download/ep-20261217-0118/ep-20261217-0118.mp3",
+      "bytes": 15102442,
+      "duration": "00:31:27"
+    },
     {
       "tag": "ep-20261216-0147",
       "guid": "ep-20261216-0147",
@@ -296,18 +312,7 @@
       "url": "https://github.com/roak999/yt-podcast/releases/download/ep-20261204-0622/ep-20261204-0622.mp3",
       "bytes": 8675270,
       "duration": "00:18:04"
-    },
-    {
-      "tag": "ep-20261203-1728",
-      "guid": "ep-20261203-1728",
-      "title": "12/3 日経平均61609円大幅続伸！年末相場の注目点と需給動向",
-      "day": "2026-12-03",
-      "description": "2026年12月3日の日経平均の大幅高とTOPIXの動向、年末に向けた注目イベントや中小型株の動きについて分かりやすく解説します。\n\n取り上げた動画:\n・株投ハタチャンネル「12月3日（木）日経平均大引けは977円高61609円と11月SQ値61414円を上抜く。中間配当の再投資に伴う買い需要が需給面での支え。」 https://www.youtube.com/watch?v=UgJd_y3AVwg",
-      "pub_date": "Thu, 03 Dec 2026 17:28:16 +0900",
-      "url": "https://github.com/roak999/yt-podcast/releases/download/ep-20261203-1728/ep-20261203-1728.mp3",
-      "bytes": 7721799,
-      "duration": "00:16:05"
     }
   ],
-  "last_collect_at": "2026-12-16T01:47:47.108514+09:00"
+  "last_collect_at": "2026-12-17T01:14:36.159861+09:00"
 }
