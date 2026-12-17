@@ -11,6 +11,19 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
     <item>
+      <title>12/17 日経平均1732円高も警戒感残る相場動向</title>
+      <description>2026年12月17日の相場を解説した2本の動画を紹介。半導体株急反発による日経平均大幅高の背景や、節税売り・米国株リスクに対する今後の立ち回り方をまとめます。
+
+取り上げた動画:
+・株投ハタチャンネル「12月17日(木）日経平均終値は1732円高の5万9765円と高値引け。日足は逆三尊型（トリプル底）。AI・半導体株中心に買い優勢。」 https://www.youtube.com/watch?v=maYS_jfCmKQ
+・朝倉慶のASK1「2026年12月17日【アドバンテスト・SBGが牽引　日経平均59,765円】（市況放送【毎日配信】）」 https://www.youtube.com/watch?v=5YfhxZMu-wo</description>
+      <pubDate>Fri, 18 Dec 2026 01:17:31 +0900</pubDate>
+      <guid isPermaLink="false">ep-20261218-0117</guid>
+      <enclosure url="https://github.com/roak999/yt-podcast/releases/download/ep-20261218-0117/ep-20261218-0117.mp3" length="14877042" type="audio/mpeg"/>
+      <itunes:duration>00:30:59</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12/16 激変の年末相場と2027年こどもNISA</title>
       <description>2026年12月16日配信の投資動画3本を解説。一時1300円超急落後に反発した日経平均と162円台の歴史的円安、年末の需給悪化に対するプロの異なる見解を比較。さらに2027年開始のこどもNISAの誤解と注意点を整理します。
 
@@ -204,20 +217,6 @@
       <guid isPermaLink="false">ep-20261204-1858</guid>
       <enclosure url="https://github.com/roak999/yt-podcast/releases/download/ep-20261204-1858/ep-20261204-1858.mp3" length="12665768" type="audio/mpeg"/>
       <itunes:duration>00:26:23</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>12/3 日経平均6日続伸の足元と歴史的サイクルが示す警戒感</title>
-      <description>2026年12月3日配信の動画3本をピックアップ。6万1000円台へ上昇した日経平均の足元の強さと、中央銀行の金の動きや歴史的サイクルから読み解く将来の調整リスクについて、各専門家の視点を整理して解説します。
-
-取り上げた動画:
-・いけがみ「【なぜ今？】中央銀行が金を動かし始めた本当の理由。AIバブルと利上げ、世界恐慌の直前とそっくりな今の株式市場が今後どうなるのか解説します」 https://www.youtube.com/watch?v=1HlRi6ET37s
-・朝倉慶のASK1「2026年12月3日【日経平均6日続伸　悲観連鎖の流れ止まるか】（市況放送【毎日配信】）」 https://www.youtube.com/watch?v=cwIpen47RQs
-・楽待 RAKUMACHI「【日経平均200万】株価はこの先30年上がる／相場64年のサイクル／スーパーエルニーニョの影響／世界最大ファンドが日本回帰《渡部清二×瀧澤信》」 https://www.youtube.com/watch?v=3gg3gc7D2o4</description>
-      <pubDate>Fri, 04 Dec 2026 06:22:42 +0900</pubDate>
-      <guid isPermaLink="false">ep-20261204-0622</guid>
-      <enclosure url="https://github.com/roak999/yt-podcast/releases/download/ep-20261204-0622/ep-20261204-0622.mp3" length="8675270" type="audio/mpeg"/>
-      <itunes:duration>00:18:04</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
