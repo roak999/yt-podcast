@@ -11,8 +11,6 @@
     "いけがみ": "UCkh8USYh3M-4C94dJQonIgQ"
   },
   "processed": {
-    "tUvfzysrChw": "2026-11-21",
-    "9UDQKrYEzgQ": "2026-11-21",
     "Qsn9wY6DDeo": "2026-11-22",
     "VUzAggIKL3M": "2026-11-22",
     "BYyuTj0GmaY": "2026-11-22",
@@ -155,9 +153,24 @@
     "bWz307V_eQM": "2026-12-20",
     "Vak3JkblQq4": "2026-12-21",
     "IicB87OoMFg": "2026-12-21",
-    "orRWd1P2xFk": "2026-12-21"
+    "orRWd1P2xFk": "2026-12-21",
+    "T8hyfm3wodQ": "2026-12-21",
+    "rkfP61IrSDc": "2026-12-22",
+    "LF7Dn2nqqrU": "2026-12-22",
+    "-mfrJCXAjrc": "2026-12-22"
   },
   "episodes": [
+    {
+      "tag": "ep-20261222-0116",
+      "guid": "ep-20261222-0116",
+      "title": "12/21 2026年12月22日今朝のまとめ！日経平均956円高とエーアイ時代の連想投資術",
+      "day": "2026-12-21",
+      "description": "2026年12月21日配信の動画3本を解説。日経平均が956円高と大幅上昇しテクニカル面で買いシグナルが点灯した日本株相場や、防衛・宇宙関連の盛り上がりを分析。さらに、エーアイ普及のその先を見据えて3から4手先を読む思考実験まで、耳で聞いてすぐわかるポイントをお届けします。\n\n取り上げた動画:\n・株投ハタチャンネル「12月21日（月）日経平均は956円高。終値で5日線が25日線を上抜きミニGCを示現。さらに25日線も右肩上がりへ変化（買いシグナル）」 https://www.youtube.com/watch?v=rkfP61IrSDc\n・朝倉慶のASK1「2026年12月21日【日経平均3日続伸！　防衛宇宙関連久々に盛り上がる】（市況放送【毎日配信】）」 https://www.youtube.com/watch?v=LF7Dn2nqqrU\n・izumidaizm「【AIの次に来るのは？】AIの普及で広告ビジネスは壊滅？予算は計測・評価へ!?｜“風が吹けば桶屋が儲かる”で考える株の連想ゲーム｜プロ2人が3〜4手先を読む思考実験【元機関投資家が考察】」 https://www.youtube.com/watch?v=-mfrJCXAjrc",
+      "pub_date": "Tue, 22 Dec 2026 01:16:55 +0900",
+      "url": "https://github.com/roak999/yt-podcast/releases/download/ep-20261222-0116/ep-20261222-0116.mp3",
+      "bytes": 9750304,
+      "duration": "00:20:18"
+    },
     {
       "tag": "ep-20261221-0117",
       "guid": "ep-20261221-0117",
@@ -300,18 +313,7 @@
       "url": "https://github.com/roak999/yt-podcast/releases/download/ep-20261208-0116/ep-20261208-0116.mp3",
       "bytes": 12695946,
       "duration": "00:26:26"
-    },
-    {
-      "tag": "ep-20261207-0116",
-      "guid": "ep-20261207-0116",
-      "title": "12/6 AIの地殻変動と揺らぐ週明け相場",
-      "day": "2026-12-06",
-      "description": "2026年12月6日配信の3本を特集。AIが数学の難問を証明した衝撃から、米雇用統計の悪化や大手テック企業の悪材料を受けた週明け相場の警戒感、年末ラリーの可能性まで、元機関投資家や人気配信者の多角的な視点を整理します。\n\n取り上げた動画:\n・izumidaizm「【リーマン予想問題】Claudeが160年人類が解けなかった問題を6週間で証明？人類が読めない1700万行｜Lean｜人間が後工程を処理する「AI 2.0」とは【元機関投資家が解説】」 https://www.youtube.com/watch?v=5m0Nh082xh0\n・株投ハタチャンネル「12月6日(日）週明けの相場予想。AI・半導体関連銘柄を中心に荒い値動きか？」 https://www.youtube.com/watch?v=nfqRM3wo2vE\n・いけがみ「【相場解説】日米の同時利上げで今後株式市場に何が起きるのか。FOMC・日銀会合を前に個人投資家がやるべきの準備【配信日12/6】」 https://www.youtube.com/watch?v=r5k4HumFn_k",
-      "pub_date": "Mon, 07 Dec 2026 01:16:46 +0900",
-      "url": "https://github.com/roak999/yt-podcast/releases/download/ep-20261207-0116/ep-20261207-0116.mp3",
-      "bytes": 15455913,
-      "duration": "00:32:11"
     }
   ],
-  "last_collect_at": "2026-12-21T01:14:42.640319+09:00"
+  "last_collect_at": "2026-12-22T01:14:15.877909+09:00"
 }
