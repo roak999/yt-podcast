@@ -11,9 +11,6 @@
     "いけがみ": "UCkh8USYh3M-4C94dJQonIgQ"
   },
   "processed": {
-    "Qsn9wY6DDeo": "2026-11-22",
-    "VUzAggIKL3M": "2026-11-22",
-    "BYyuTj0GmaY": "2026-11-22",
     "J1d2Ppr27SM": "2026-11-24",
     "30kMD4YxdY8": "2026-11-24",
     "-sIjZelZglA": "2026-11-24",
@@ -157,9 +154,24 @@
     "T8hyfm3wodQ": "2026-12-21",
     "rkfP61IrSDc": "2026-12-22",
     "LF7Dn2nqqrU": "2026-12-22",
-    "-mfrJCXAjrc": "2026-12-22"
+    "-mfrJCXAjrc": "2026-12-22",
+    "40qryHNQzxo": "2026-12-22",
+    "onzkL7-cZZ4": "2026-12-22",
+    "oC_w6Yl4d8M": "2026-12-23",
+    "tED-aL-OfRs": "2026-12-23"
   },
   "episodes": [
+    {
+      "tag": "ep-20261223-0135",
+      "guid": "ep-20261223-0135",
+      "title": "12/22 日経平均425円安！半導体から内需株への資金移動と年末の節税対策",
+      "day": "2026-12-22",
+      "description": "2026年12月22日配信の2本の動画を解説。425円安となった日経平均株価の動きや、半導体株から内需株への資金移動、チャートに出た逆三尊の底入れサインを検証します。さらに12月28日までの節税損切りの重要性や、年末年始に向けた信用ポジション管理・資金管理のポイントまでわかりやすくお届けします。\n\n取り上げた動画:\n・株投ハタチャンネル「12月22日(火）日経平均は425円安と反落。底入れのサインは出ているものの、28日までは節税対策の売りなどでもみ合い継続か。」 https://www.youtube.com/watch?v=oC_w6Yl4d8M\n・朝倉慶のASK1「2026年12月22日【日経平均425円安　半導体から内需へバトンが渡った1日】（市況放送【毎日配信】）」 https://www.youtube.com/watch?v=tED-aL-OfRs",
+      "pub_date": "Wed, 23 Dec 2026 01:35:02 +0900",
+      "url": "https://github.com/roak999/yt-podcast/releases/download/ep-20261223-0135/ep-20261223-0135.mp3",
+      "bytes": 11745752,
+      "duration": "00:24:28"
+    },
     {
       "tag": "ep-20261222-0116",
       "guid": "ep-20261222-0116",
@@ -302,18 +314,7 @@
       "url": "https://github.com/roak999/yt-podcast/releases/download/ep-20261209-0116/ep-20261209-0116.mp3",
       "bytes": 14422995,
       "duration": "00:30:02"
-    },
-    {
-      "tag": "ep-20261208-0116",
-      "guid": "ep-20261208-0116",
-      "title": "12/7 エヌビディア波乱とAI相場の行方・崩壊しない長期投資術",
-      "day": "2026-12-07",
-      "description": "2026年12月7日配信の動画6本を解説。エヌビディア問題によるエーアイ・半導体株の失速背景と資金の避難先、恐怖指数ブイアイエックスの正しい活用法、暴落相場を乗り切る投資家のメンタル、歴史的サイクルから見る日本株や実物資産の強みなど、相場波乱期に個人投資家が生き残るための視点を分かりやすく整理します。\n\n取り上げた動画:\n・楽待 RAKUMACHI「【NVIDIAで1億大損!?】米国株「23時間取引」開始で乱高下の冬へ／バフェット流・長期投資の神髄／Anthropic、SpaceX…ティールに学ぶナスダックの極意《資産4億円投資家・ナスダッ子》」 https://www.youtube.com/watch?v=hEz6w3Ei2OU\n・株投ハタチャンネル「12月7日(月）日経平均は続落。朝高後、台湾加権指数急落などの影響で、AI・半導体株が売りに押される形で下げに転じた。自動車株などはしっかり。」 https://www.youtube.com/watch?v=Hzauka_5ups\n・朝倉慶のASK1「2026年12月7日【エヌビディア問題収まらず　AI関連株落ち着かず】（市況放送【毎日配信】）」 https://www.youtube.com/watch?v=6AAgz1CG0Bo\n・izumidaizm「【恐怖指数・VIX】「みんなが恐怖の時に買え」は本当か？機関投資家はVIXで売買しない？Fear & Greedが0に近い時に買っていたら？S&P500の過去データで確認【元機関投資家が解説】」 https://www.youtube.com/watch?v=ebC9sFJSRFc\n・楽待 RAKUMACHI「【300年ルールの終焉】日本株の時代到来／米国債すら危ない？／世界最古の企業は日本／銀座の土地より農地が強い《渡部清二×瀧澤信》」 https://www.youtube.com/watch?v=9ZUbEHzfnJM\n・楽待 RAKUMACHI「【魔の1月到来か】NVIDIA一強はいつまで続く？／Anthropic・OpenAI・Google・Meta...最新AI勢力図を解説／半導体3つの逆風とは《大川智弘×今井翔太：不惑のマーケット》」 https://www.youtube.com/watch?v=StXDrBacgec",
-      "pub_date": "Tue, 08 Dec 2026 01:16:39 +0900",
-      "url": "https://github.com/roak999/yt-podcast/releases/download/ep-20261208-0116/ep-20261208-0116.mp3",
-      "bytes": 12695946,
-      "duration": "00:26:26"
     }
   ],
-  "last_collect_at": "2026-12-22T01:14:15.877909+09:00"
+  "last_collect_at": "2026-12-23T01:14:27.937770+09:00"
 }
