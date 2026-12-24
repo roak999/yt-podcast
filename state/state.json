@@ -11,18 +11,6 @@
     "いけがみ": "UCkh8USYh3M-4C94dJQonIgQ"
   },
   "processed": {
-    "J1d2Ppr27SM": "2026-11-24",
-    "30kMD4YxdY8": "2026-11-24",
-    "-sIjZelZglA": "2026-11-24",
-    "1gD9vxMNgAc": "2026-11-24",
-    "kncLmKUxzkE": "2026-11-24",
-    "PMmSALvqQMA": "2026-11-24",
-    "sIupn9wgKCE": "2026-11-24",
-    "5kn0O5Swm78": "2026-11-24",
-    "wpr84pe8hmE": "2026-11-24",
-    "Mpv7qAI24wk": "2026-11-24",
-    "hAqJdJqlRu8": "2026-11-24",
-    "Bj9jp4xSa5Q": "2026-11-24",
     "yLvUtlNeUV4": "2026-11-25",
     "JUJcrx937hQ": "2026-11-25",
     "_PcIGc_rl08": "2026-11-25",
@@ -165,9 +153,25 @@
     "5JPj5IxExkI": "2026-12-24",
     "8egTjNX31lg": "2026-12-24",
     "gk8ipRBImbA": "2026-12-24",
-    "FY3T9YNu3XU": "2026-12-24"
+    "FY3T9YNu3XU": "2026-12-24",
+    "BokfnBI5QcQ": "2026-12-24",
+    "nNLwuJ_WlzU": "2026-12-25",
+    "m2Xp3mpl998": "2026-12-25",
+    "5rtbVdhmi5g": "2026-12-25",
+    "UaAnvmL9B70": "2026-12-25"
   },
   "episodes": [
+    {
+      "tag": "ep-20261225-0125",
+      "guid": "ep-20261225-0125",
+      "title": "12/24 年末相場の攻防とAIから広がる資金シフト",
+      "day": "2026-12-24",
+      "description": "2026年12月24日配信の動画4本を特集。日経平均が6万1000円の節目を試す中、プロ投資家の間ではハイテク株からディフェンシブ株への資金移動が進んでいます。さらにビットコイン急落の背景と今後の見通しまで詳しく整理します。\n\n取り上げた動画:\n・株投ハタチャンネル「12月24日（木）日経平均は418円高で引けた。節税対策の売りや海外投資家不在の閑散相場の中、「6万1000円の壁」が上値を阻んだ。」 https://www.youtube.com/watch?v=nNLwuJ_WlzU\n・楽待 RAKUMACHI「【ビットコイン暴落】2027年、底はいつ？／「元1億円の男」くらまが大損失でも買い続ける理由／AIの暗号解読リスクは本物か／5回目の半減期で復活なるか《くらま×松嶋真倫×野沢春日》」 https://www.youtube.com/watch?v=m2Xp3mpl998\n・朝倉慶のASK1「2026年12月24日【日経平均反発　フィジカルAIが強い】（市況放送【毎日配信】）」 https://www.youtube.com/watch?v=5rtbVdhmi5g\n・いけがみ「【異常事態】ウォール街のプロが20年に一度の速さでハイテク株を手放している。逃げたお金の「引っ越し先」と、新NISA・S&P500・日本株がこれからどうなるのかを投資銀行出身が徹底解説」 https://www.youtube.com/watch?v=UaAnvmL9B70",
+      "pub_date": "Fri, 25 Dec 2026 01:25:33 +0900",
+      "url": "https://github.com/roak999/yt-podcast/releases/download/ep-20261225-0125/ep-20261225-0125.mp3",
+      "bytes": 14045686,
+      "duration": "00:29:15"
+    },
     {
       "tag": "ep-20261224-0135",
       "guid": "ep-20261224-0135",
@@ -310,18 +314,7 @@
       "url": "https://github.com/roak999/yt-podcast/releases/download/ep-20261211-0119/ep-20261211-0119.mp3",
       "bytes": 13470661,
       "duration": "00:28:03"
-    },
-    {
-      "tag": "ep-20261210-0120",
-      "guid": "ep-20261210-0120",
-      "title": "12/9 半導体急落とAI相場の変調、年末の資産総点検",
-      "day": "2026-12-09",
-      "description": "2026年12月9日配信の投資動画4本を整理。半導体株の急落やオープンエーアイの成長鈍化懸念で荒れる市場環境の分析から、資金シフトの動き、年末に向けたニーサやイデコの注意点まで分かりやすく解説します。\n\n取り上げた動画:\n・株投ハタチャンネル「12月9日（水）日経平均は657円安。TOPIXの200日線は、わずかながら右肩下がりへ変化。不安定なAI関連　下値支えるソフトウエア関連。」 https://www.youtube.com/watch?v=Q0aUoQZ3Opo\n・90SecondsJP「900 SECONDS【AI相場の最大の弱点が露呈!? OpenAIの成長鈍化が引き起こす負の連鎖】」 https://www.youtube.com/watch?v=ZbhQ9EGRdJw\n・朝倉慶のASK1「2026年12月9日【日経平均反落　半導体株安止まらず】（市況放送【毎日配信】）」 https://www.youtube.com/watch?v=4q3WIkKffGU\n・izumidaizm「【年末のお金の棚卸し】NISA・iDeCoの期限と“落とし穴“｜年内のNISAは12月28日まで!?枠も損も来年に繰り越せない｜今年動くか来年でいいか!?【元機関投資家×ファンドアナリストが解説】」 https://www.youtube.com/watch?v=ycC4fMCAIf8",
-      "pub_date": "Thu, 10 Dec 2026 01:20:25 +0900",
-      "url": "https://github.com/roak999/yt-podcast/releases/download/ep-20261210-0120/ep-20261210-0120.mp3",
-      "bytes": 14362683,
-      "duration": "00:29:55"
     }
   ],
-  "last_collect_at": "2026-12-24T01:26:10.448797+09:00"
+  "last_collect_at": "2026-12-25T01:20:47.340789+09:00"
 }

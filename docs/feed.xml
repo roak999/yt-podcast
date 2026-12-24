@@ -11,6 +11,21 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
     <item>
+      <title>12/24 年末相場の攻防とAIから広がる資金シフト</title>
+      <description>2026年12月24日配信の動画4本を特集。日経平均が6万1000円の節目を試す中、プロ投資家の間ではハイテク株からディフェンシブ株への資金移動が進んでいます。さらにビットコイン急落の背景と今後の見通しまで詳しく整理します。
+
+取り上げた動画:
+・株投ハタチャンネル「12月24日（木）日経平均は418円高で引けた。節税対策の売りや海外投資家不在の閑散相場の中、「6万1000円の壁」が上値を阻んだ。」 https://www.youtube.com/watch?v=nNLwuJ_WlzU
+・楽待 RAKUMACHI「【ビットコイン暴落】2027年、底はいつ？／「元1億円の男」くらまが大損失でも買い続ける理由／AIの暗号解読リスクは本物か／5回目の半減期で復活なるか《くらま×松嶋真倫×野沢春日》」 https://www.youtube.com/watch?v=m2Xp3mpl998
+・朝倉慶のASK1「2026年12月24日【日経平均反発　フィジカルAIが強い】（市況放送【毎日配信】）」 https://www.youtube.com/watch?v=5rtbVdhmi5g
+・いけがみ「【異常事態】ウォール街のプロが20年に一度の速さでハイテク株を手放している。逃げたお金の「引っ越し先」と、新NISA・S&amp;P500・日本株がこれからどうなるのかを投資銀行出身が徹底解説」 https://www.youtube.com/watch?v=UaAnvmL9B70</description>
+      <pubDate>Fri, 25 Dec 2026 01:25:33 +0900</pubDate>
+      <guid isPermaLink="false">ep-20261225-0125</guid>
+      <enclosure url="https://github.com/roak999/yt-podcast/releases/download/ep-20261225-0125/ep-20261225-0125.mp3" length="14045686" type="audio/mpeg"/>
+      <itunes:duration>00:29:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12/23 2026年12月23日版！日経平均急落と2027年の注目テーマ</title>
       <description>2026年12月23日配信の動画4本をピックアップ。米国の対中規制による日経平均800円超の下落要因や年末年始の見通し、さらに2027年の利上げ局面に向けた注目テーマ、健康保険や年金の制度改定に対する防衛策まで分かりやすく解説します。
 
@@ -196,21 +211,6 @@
       <guid isPermaLink="false">ep-20261211-0119</guid>
       <enclosure url="https://github.com/roak999/yt-podcast/releases/download/ep-20261211-0119/ep-20261211-0119.mp3" length="13470661" type="audio/mpeg"/>
       <itunes:duration>00:28:03</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>12/9 半導体急落とAI相場の変調、年末の資産総点検</title>
-      <description>2026年12月9日配信の投資動画4本を整理。半導体株の急落やオープンエーアイの成長鈍化懸念で荒れる市場環境の分析から、資金シフトの動き、年末に向けたニーサやイデコの注意点まで分かりやすく解説します。
-
-取り上げた動画:
-・株投ハタチャンネル「12月9日（水）日経平均は657円安。TOPIXの200日線は、わずかながら右肩下がりへ変化。不安定なAI関連　下値支えるソフトウエア関連。」 https://www.youtube.com/watch?v=Q0aUoQZ3Opo
-・90SecondsJP「900 SECONDS【AI相場の最大の弱点が露呈!? OpenAIの成長鈍化が引き起こす負の連鎖】」 https://www.youtube.com/watch?v=ZbhQ9EGRdJw
-・朝倉慶のASK1「2026年12月9日【日経平均反落　半導体株安止まらず】（市況放送【毎日配信】）」 https://www.youtube.com/watch?v=4q3WIkKffGU
-・izumidaizm「【年末のお金の棚卸し】NISA・iDeCoの期限と“落とし穴“｜年内のNISAは12月28日まで!?枠も損も来年に繰り越せない｜今年動くか来年でいいか!?【元機関投資家×ファンドアナリストが解説】」 https://www.youtube.com/watch?v=ycC4fMCAIf8</description>
-      <pubDate>Thu, 10 Dec 2026 01:20:25 +0900</pubDate>
-      <guid isPermaLink="false">ep-20261210-0120</guid>
-      <enclosure url="https://github.com/roak999/yt-podcast/releases/download/ep-20261210-0120/ep-20261210-0120.mp3" length="14362683" type="audio/mpeg"/>
-      <itunes:duration>00:29:55</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
