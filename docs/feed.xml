@@ -11,6 +11,19 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
     <item>
+      <title>12/27 年末の株価上昇期待と2027年に向けた金・銀の投資戦略</title>
+      <description>2026年12月27日配信の動画から、年末の日本株相場における反発への期待と、2027年に向けた金や銀などの貴金属市場の展望を解説します。高配当株や定額積立といった個人投資家に役立つ視点をお届けします。
+
+取り上げた動画:
+・株投ハタチャンネル「12月27日(日）今週の相場予想。年末にかけて“掉尾の一振”に期待。有馬記念回顧。」 https://www.youtube.com/watch?v=PFeQO0kzI2k
+・楽待 RAKUMACHI「【2027年の金価格】4800ドルまで戻るか？／米国の借金41兆ドル、利上げに限界／インフレなのに金が売られたワケ／銀は「悪魔のメタル」《Series2027・池水雄一×大橋ひろこ》」 https://www.youtube.com/watch?v=Q0J4sSL_2xQ</description>
+      <pubDate>Mon, 28 Dec 2026 01:23:58 +0900</pubDate>
+      <guid isPermaLink="false">ep-20261228-0123</guid>
+      <enclosure url="https://github.com/roak999/yt-podcast/releases/download/ep-20261228-0123/ep-20261228-0123.mp3" length="13245255" type="audio/mpeg"/>
+      <itunes:duration>00:27:35</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12/26 2027年株価予想！大統領周期とAI株反撃の条件とは</title>
       <description>2026年12月26日配信の動画から、元投資銀行のいけがみさんによる2027年の株価予測を徹底解説。過去100年の大統領周期データや金利見通し、末尾7のアノマリーを踏まえたAI株復活のシナリオと注意点を整理してお届けします。
 
@@ -194,19 +207,6 @@
       <guid isPermaLink="false">ep-20261214-0116</guid>
       <enclosure url="https://github.com/roak999/yt-podcast/releases/download/ep-20261214-0116/ep-20261214-0116.mp3" length="14485781" type="audio/mpeg"/>
       <itunes:duration>00:30:10</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>12/12 AI相場の調整は好機か？長期トレンドと企業選別</title>
-      <description>2026年12月12日配信の2本の動画から、足元のハイテク株調整の背景と中長期の投資戦略を解説。共通する長期成長トレンドへの見方と着眼点の違いを整理します。
-
-取り上げた動画:
-・楽待 RAKUMACHI「【楽待IRセミナー】上場企業4社が語る「成長戦略」／大川智宏が読む最新マーケット《ブロードエンタープライズ・Sun Asterisk・Zenken・M&amp;Aロイヤルアドバイザリー／進行：堤友香》」 https://www.youtube.com/watch?v=SBSmQOy9CqM
-・いけがみ「【中間選挙後の異変】なぜ株価が戻らないのか？日本株、米国株で今何が起きているのか、個人投資家は今後どう戦えばいいのかを元機関投資家が徹底解説します」 https://www.youtube.com/watch?v=kHzQgKVCzXM</description>
-      <pubDate>Sun, 13 Dec 2026 01:26:30 +0900</pubDate>
-      <guid isPermaLink="false">ep-20261213-0126</guid>
-      <enclosure url="https://github.com/roak999/yt-podcast/releases/download/ep-20261213-0126/ep-20261213-0126.mp3" length="14397631" type="audio/mpeg"/>
-      <itunes:duration>00:29:59</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>

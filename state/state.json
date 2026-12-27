@@ -11,11 +11,6 @@
     "いけがみ": "UCkh8USYh3M-4C94dJQonIgQ"
   },
   "processed": {
-    "Bsdls-08Re4": "2026-11-27",
-    "rJRNZT76ksM": "2026-11-27",
-    "xcIaMPBZFHY": "2026-11-27",
-    "ngu13Fc6_MY": "2026-11-27",
-    "KKPrac20zqU": "2026-11-27",
     "F5guAu5J4qU": "2026-11-28",
     "7keCmp5SpTI": "2026-11-28",
     "uc-wWwXJS-A": "2026-11-28",
@@ -156,9 +151,22 @@
     "WDLZNo4JY-0": "2026-12-26",
     "anRLvswSpKo": "2026-12-26",
     "MQLkc3AKbiQ": "2026-12-26",
-    "iXKweSLwV7o": "2026-12-27"
+    "iXKweSLwV7o": "2026-12-27",
+    "PFeQO0kzI2k": "2026-12-28",
+    "Q0J4sSL_2xQ": "2026-12-28"
   },
   "episodes": [
+    {
+      "tag": "ep-20261228-0123",
+      "guid": "ep-20261228-0123",
+      "title": "12/27 年末の株価上昇期待と2027年に向けた金・銀の投資戦略",
+      "day": "2026-12-27",
+      "description": "2026年12月27日配信の動画から、年末の日本株相場における反発への期待と、2027年に向けた金や銀などの貴金属市場の展望を解説します。高配当株や定額積立といった個人投資家に役立つ視点をお届けします。\n\n取り上げた動画:\n・株投ハタチャンネル「12月27日(日）今週の相場予想。年末にかけて“掉尾の一振”に期待。有馬記念回顧。」 https://www.youtube.com/watch?v=PFeQO0kzI2k\n・楽待 RAKUMACHI「【2027年の金価格】4800ドルまで戻るか？／米国の借金41兆ドル、利上げに限界／インフレなのに金が売られたワケ／銀は「悪魔のメタル」《Series2027・池水雄一×大橋ひろこ》」 https://www.youtube.com/watch?v=Q0J4sSL_2xQ",
+      "pub_date": "Mon, 28 Dec 2026 01:23:58 +0900",
+      "url": "https://github.com/roak999/yt-podcast/releases/download/ep-20261228-0123/ep-20261228-0123.mp3",
+      "bytes": 13245255,
+      "duration": "00:27:35"
+    },
     {
       "tag": "ep-20261227-0121",
       "guid": "ep-20261227-0121",
@@ -301,18 +309,7 @@
       "url": "https://github.com/roak999/yt-podcast/releases/download/ep-20261214-0116/ep-20261214-0116.mp3",
       "bytes": 14485781,
       "duration": "00:30:10"
-    },
-    {
-      "tag": "ep-20261213-0126",
-      "guid": "ep-20261213-0126",
-      "title": "12/12 AI相場の調整は好機か？長期トレンドと企業選別",
-      "day": "2026-12-12",
-      "description": "2026年12月12日配信の2本の動画から、足元のハイテク株調整の背景と中長期の投資戦略を解説。共通する長期成長トレンドへの見方と着眼点の違いを整理します。\n\n取り上げた動画:\n・楽待 RAKUMACHI「【楽待IRセミナー】上場企業4社が語る「成長戦略」／大川智宏が読む最新マーケット《ブロードエンタープライズ・Sun Asterisk・Zenken・M&Aロイヤルアドバイザリー／進行：堤友香》」 https://www.youtube.com/watch?v=SBSmQOy9CqM\n・いけがみ「【中間選挙後の異変】なぜ株価が戻らないのか？日本株、米国株で今何が起きているのか、個人投資家は今後どう戦えばいいのかを元機関投資家が徹底解説します」 https://www.youtube.com/watch?v=kHzQgKVCzXM",
-      "pub_date": "Sun, 13 Dec 2026 01:26:30 +0900",
-      "url": "https://github.com/roak999/yt-podcast/releases/download/ep-20261213-0126/ep-20261213-0126.mp3",
-      "bytes": 14397631,
-      "duration": "00:29:59"
     }
   ],
-  "last_collect_at": "2026-12-27T01:14:17.070620+09:00"
+  "last_collect_at": "2026-12-28T01:14:38.373568+09:00"
 }
