@@ -11,6 +11,23 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
     <item>
+      <title>12/28 2026年相場総括と来年の波乱リスク</title>
+      <description>2026年12月28日配信の動画6本を解説。年末の日本株市場の動きから、株・債券・金の相場総括、さらに2027年に向けたAI株の危険信号や地政学リスクまで詳しく整理します。
+
+取り上げた動画:
+・株投ハタチャンネル「2026年12月28日（月）今年もあと残り2日立ち合い。本日の日経平均は6万円の攻防。掉尾の一振なるか？それとも不発か？」 https://www.youtube.com/watch?v=m128p8VmPkQ
+・朝倉慶のASK1「2026年12月28日【日経平均下落もTOPIXは堅調 上昇銘柄は6割】（市況放送【毎日配信】）」 https://www.youtube.com/watch?v=kSAlLVrrm2A
+・楽待 RAKUMACHI「【自滅か再生か】2027年中国、このままさらに衰退?／台湾有事より怖い「中国有事」／習近平政権が生み出す「破壊」のツケは国民へ《峯村健司×柯隆×興梠一郎・後編》」 https://www.youtube.com/watch?v=QOiJ8NVOVP4
+・izumidaizm「【株 vs 債券 vs 金】2026年の相場を総括、最後に残ったのはどれ!?｜3つとも高値から下落、金は3割安｜利上げが続くなら2027年は何を持つか!?【元機関投資家が解説】」 https://www.youtube.com/watch?v=RIjcP1xrGLU
+・楽待 RAKUMACHI「【緊急解説】トランプ大統領がキューバ攻撃、戦争に発展は?狙いは政権転覆か／中国・ロシアなど友好国の動向は／少し前から「兆候あった」 ／日本への影響どこまで?《前嶋和弘》」 https://www.youtube.com/watch?v=FlwL9XhJbQg
+・楽待 RAKUMACHI「【米国経済、乱高下?】2027年、AI関連株に3大リスク!?「OpenAIショック」、NVIDIAフアンCEO再退任も／データセンター建設4割減か／日経平均7万円、回復は年後半か《ジョセフ・クラフト》」 https://www.youtube.com/watch?v=gybX7guSHOE</description>
+      <pubDate>Tue, 29 Dec 2026 01:36:54 +0900</pubDate>
+      <guid isPermaLink="false">ep-20261229-0136</guid>
+      <enclosure url="https://github.com/roak999/yt-podcast/releases/download/ep-20261229-0136/ep-20261229-0136.mp3" length="13544940" type="audio/mpeg"/>
+      <itunes:duration>00:28:13</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12/27 年末の株価上昇期待と2027年に向けた金・銀の投資戦略</title>
       <description>2026年12月27日配信の動画から、年末の日本株相場における反発への期待と、2027年に向けた金や銀などの貴金属市場の展望を解説します。高配当株や定額積立といった個人投資家に役立つ視点をお届けします。
 
@@ -193,20 +210,6 @@
       <guid isPermaLink="false">ep-20261215-0128</guid>
       <enclosure url="https://github.com/roak999/yt-podcast/releases/download/ep-20261215-0128/ep-20261215-0128.mp3" length="12656957" type="audio/mpeg"/>
       <itunes:duration>00:26:22</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>12/13 金利上昇と調整相場！日米の節目で個人投資家はどう動くべきか</title>
-      <description>2026年12月13日配信の投資YouTube動画3本を要約。日米の金利上昇や年末の調整局面を迎える中、新NISAの積立をどうすべきか、個別株やキャッシュの管理法について、専門家たちの見立てと投資戦略を分かりやすく整理します。
-
-取り上げた動画:
-・株投ハタチャンネル「12月13日（日）先週末の相場状況と週明けの相場予想。損益通算の売りは続く。14倍台のPERに注目！」 https://www.youtube.com/watch?v=tMfbOwnA-K0
-・izumidaizm「【金利上昇】含み益が減り続ける今、新NISAの積立は続けていいのか!?｜FRBは0.25%利上げ、日銀も1.5%へ引き上げ報道｜積立だけか現金・債券も持つか!?【元機関投資家が解説】」 https://www.youtube.com/watch?v=nMeAb3kAX2s
-・いけがみ「暴落か上昇か？日米市場のシナリオ別・投資戦略！機関投資家の視点【配信日12/13】」 https://www.youtube.com/watch?v=u4hdshxxL2Q</description>
-      <pubDate>Mon, 14 Dec 2026 01:16:47 +0900</pubDate>
-      <guid isPermaLink="false">ep-20261214-0116</guid>
-      <enclosure url="https://github.com/roak999/yt-podcast/releases/download/ep-20261214-0116/ep-20261214-0116.mp3" length="14485781" type="audio/mpeg"/>
-      <itunes:duration>00:30:10</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
