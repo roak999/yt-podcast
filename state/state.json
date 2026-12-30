@@ -11,14 +11,6 @@
     "いけがみ": "UCkh8USYh3M-4C94dJQonIgQ"
   },
   "processed": {
-    "R8Em5BOBPuE": "2026-11-30",
-    "OrTpWLGlzns": "2026-11-30",
-    "O7rQPa615lI": "2026-11-30",
-    "-BIZf_s1ZdE": "2026-11-30",
-    "dXp5luZuaak": "2026-11-30",
-    "zCK7yjOpgrI": "2026-11-30",
-    "aICA-sYIOKY": "2026-11-30",
-    "vZu4YqmSIGI": "2026-11-30",
     "7nH6khPkX6Q": "2026-12-01",
     "UiyRSrKFYfs": "2026-12-02",
     "tHmsUy7IcJU": "2026-12-02",
@@ -162,9 +154,24 @@
     "5iCjar6h2YQ": "2026-12-30",
     "zQ0gfPKpSDs": "2026-12-30",
     "L1fl6dwZCgc": "2026-12-30",
-    "FdkhQkIRWxs": "2026-12-30"
+    "FdkhQkIRWxs": "2026-12-30",
+    "HeXSSwzRAJI": "2026-12-30",
+    "ftynQyOser4": "2026-12-31",
+    "iFowb3DqTfI": "2026-12-31",
+    "bDvDi-5IM7Y": "2026-12-31"
   },
   "episodes": [
+    {
+      "tag": "ep-20261231-0120",
+      "guid": "ep-20261231-0120",
+      "title": "12/30 2026年大納会と2027年の展望",
+      "day": "2026-12-30",
+      "description": "2026年12月30日の大納会を終えた株式市場について、3本の動画を解説します。記録的な年間上げ幅となった2026年を振り返りつつ、さらなる株高を見込む強気論から金利上昇を警戒する慎重論まで、2027年の相場展望と個人の投資スタンスを整理します。\n\n取り上げた動画:\n・株投ハタチャンネル「2026年12月30日(水）大納会の日経平均は304円高の61060円で引けた。年間上げ幅は10720円と過去最大。緩やかなインフレと経済成長が続くとの見方が株高の下支え要因。」 https://www.youtube.com/watch?v=ftynQyOser4\n・朝倉慶のASK1「2026年12月30日【株高に乗れ！　2027年は歴史的な年になる】（市況放送【毎日配信】）」 https://www.youtube.com/watch?v=iFowb3DqTfI\n・izumidaizm「【2026年→2027年の相場】“積極的に運用しない“のも選択肢!?プロが警戒する金利上昇｜今年を漢字1文字で振り返る年末座談会｜攻めるか守るか!?【元機関投資家×ファンドアナリストが解説】」 https://www.youtube.com/watch?v=bDvDi-5IM7Y",
+      "pub_date": "Thu, 31 Dec 2026 01:20:23 +0900",
+      "url": "https://github.com/roak999/yt-podcast/releases/download/ep-20261231-0120/ep-20261231-0120.mp3",
+      "bytes": 10935073,
+      "duration": "00:22:46"
+    },
     {
       "tag": "ep-20261230-0122",
       "guid": "ep-20261230-0122",
@@ -307,18 +314,7 @@
       "url": "https://github.com/roak999/yt-podcast/releases/download/ep-20261217-0118/ep-20261217-0118.mp3",
       "bytes": 15102442,
       "duration": "00:31:27"
-    },
-    {
-      "tag": "ep-20261216-0147",
-      "guid": "ep-20261216-0147",
-      "title": "12/15 株安と利上げ局面の行方と年末相場",
-      "day": "2026-12-15",
-      "description": "2026年12月15日配信の動画3本を解説。日米の金利動向や景気懸念、年末の節税売り、AIデータセンターの資金調達環境まで、先行きを見極める視点を整理します。\n\n取り上げた動画:\n・株投ハタチャンネル「12月15日（火）日経平均は485円安。米株安から半導体関連や銀行株などが売られた一方で、幕間つなぎで小型グロース株の一角が買われた。」 https://www.youtube.com/watch?v=pC_FPmlw0kM\n・いけがみ「【異常事態】株が下がる中、日米がそろって利上げする本当の理由。借金が生む「株価のブーム」と、その先の暴落への備え方を投資銀行出身が徹底解説」 https://www.youtube.com/watch?v=BJ-hCyf1jSU\n・朝倉慶のASK1「2026年12月15日【FRBの利上げとAIデータセンターの選別】（市況放送【毎日配信】）」 https://www.youtube.com/watch?v=2TWTMWUNUgo",
-      "pub_date": "Wed, 16 Dec 2026 01:47:54 +0900",
-      "url": "https://github.com/roak999/yt-podcast/releases/download/ep-20261216-0147/ep-20261216-0147.mp3",
-      "bytes": 15394094,
-      "duration": "00:32:04"
     }
   ],
-  "last_collect_at": "2026-12-30T01:14:38.708189+09:00"
+  "last_collect_at": "2026-12-31T01:14:26.487519+09:00"
 }
