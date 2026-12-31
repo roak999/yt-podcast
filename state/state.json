@@ -11,7 +11,6 @@
     "いけがみ": "UCkh8USYh3M-4C94dJQonIgQ"
   },
   "processed": {
-    "7nH6khPkX6Q": "2026-12-01",
     "UiyRSrKFYfs": "2026-12-02",
     "tHmsUy7IcJU": "2026-12-02",
     "Rhn1MYUF8_I": "2026-12-02",
@@ -158,9 +157,22 @@
     "HeXSSwzRAJI": "2026-12-30",
     "ftynQyOser4": "2026-12-31",
     "iFowb3DqTfI": "2026-12-31",
-    "bDvDi-5IM7Y": "2026-12-31"
+    "bDvDi-5IM7Y": "2026-12-31",
+    "uWn-BzLHqJw": "2026-12-31",
+    "ywuTNyvjQCs": "2027-01-01"
   },
   "episodes": [
+    {
+      "tag": "ep-20270101-0116",
+      "guid": "ep-20270101-0116",
+      "title": "12/31 米金利高止まりの真相とオルカンへの影響",
+      "day": "2026-12-31",
+      "description": "2026年12月31日公開のいけがみさんの動画を解説。米国の財政赤字と長期金利高止まりの背景にある債券自警団の動きや、為替変動がオルカンや日本株に与える影響、個人投資家が取るべき備えを分かりやすく整理します。\n\n取り上げた動画:\n・いけがみ「【金融リセット】円安の本当の原因は、日本ではなく〇〇にある。8兆円の円買いでも止まらない理由と、オルカン・日本株がどうなるのかを投資銀行出身が徹底解説」 https://www.youtube.com/watch?v=ywuTNyvjQCs",
+      "pub_date": "Fri, 01 Jan 2027 01:16:05 +0900",
+      "url": "https://github.com/roak999/yt-podcast/releases/download/ep-20270101-0116/ep-20270101-0116.mp3",
+      "bytes": 12601463,
+      "duration": "00:26:15"
+    },
     {
       "tag": "ep-20261231-0120",
       "guid": "ep-20261231-0120",
@@ -303,18 +315,7 @@
       "url": "https://github.com/roak999/yt-podcast/releases/download/ep-20261218-0117/ep-20261218-0117.mp3",
       "bytes": 14877042,
       "duration": "00:30:59"
-    },
-    {
-      "tag": "ep-20261217-0118",
-      "guid": "ep-20261217-0118",
-      "title": "12/16 激変の年末相場と2027年こどもNISA",
-      "day": "2026-12-16",
-      "description": "2026年12月16日配信の投資動画3本を解説。一時1300円超急落後に反発した日経平均と162円台の歴史的円安、年末の需給悪化に対するプロの異なる見解を比較。さらに2027年開始のこどもNISAの誤解と注意点を整理します。\n\n取り上げた動画:\n・株投ハタチャンネル「12月16日（水）日経平均は165円安と続落。米中首脳会談の結果を好感し後場から半導体関連買われるも戻りは鈍い。金融株下げ続く。」 https://www.youtube.com/watch?v=CF5cLf3m_FE\n・朝倉慶のASK1「2026年12月16日【日経平均下値固め ドル円相場162円台】（市況放送【毎日配信】）」 https://www.youtube.com/watch?v=C5pPJRO9a7I\n・izumidaizm「【こどもNISA】非課税枠が600万円増えるは“勘違い“!?子ども本人の1800万円を前倒しで使う制度｜親の枠は1円も減らない｜始めるか親のNISAが先か!?【元機関投資家×ファンドアナリストが解説】」 https://www.youtube.com/watch?v=u4TrXuhgLl8",
-      "pub_date": "Thu, 17 Dec 2026 01:18:39 +0900",
-      "url": "https://github.com/roak999/yt-podcast/releases/download/ep-20261217-0118/ep-20261217-0118.mp3",
-      "bytes": 15102442,
-      "duration": "00:31:27"
     }
   ],
-  "last_collect_at": "2026-12-31T01:14:26.487519+09:00"
+  "last_collect_at": "2027-01-01T01:14:20.671122+09:00"
 }
