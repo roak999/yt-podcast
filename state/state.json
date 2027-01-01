@@ -11,12 +11,6 @@
     "いけがみ": "UCkh8USYh3M-4C94dJQonIgQ"
   },
   "processed": {
-    "UiyRSrKFYfs": "2026-12-02",
-    "tHmsUy7IcJU": "2026-12-02",
-    "Rhn1MYUF8_I": "2026-12-02",
-    "Mxrnv1rUk0o": "2026-12-02",
-    "KE5C4dzxl8Y": "2026-12-02",
-    "VthmzZVIbuo": "2026-12-02",
     "MUWdN4dU9Ec": "2026-12-03",
     "UgJd_y3AVwg": "2026-12-03",
     "xMZZs33FrjY": "2026-12-03",
@@ -159,9 +153,22 @@
     "iFowb3DqTfI": "2026-12-31",
     "bDvDi-5IM7Y": "2026-12-31",
     "uWn-BzLHqJw": "2026-12-31",
-    "ywuTNyvjQCs": "2027-01-01"
+    "ywuTNyvjQCs": "2027-01-01",
+    "Ybd-ftrJTZo": "2027-01-02",
+    "ixu_WJq8mhQ": "2027-01-02"
   },
   "episodes": [
+    {
+      "tag": "ep-20270102-0117",
+      "guid": "ep-20270102-0117",
+      "title": "1/1 2027年の株価見通しとAI相場のゆくえ",
+      "day": "2027-01-01",
+      "description": "2027年1月1日に配信された2本の動画から、2027年の日米株価見通しやAI相場の変化を解説します。日経平均の7万円超えの可能性やAI銘柄の選別、政策や客観的データに基づく投資判断のポイントを分かりやすく整理してお伝えします。\n\n取り上げた動画:\n・楽待 RAKUMACHI「【2027年の日経平均】「7万円超え」はある？／AI相場は崩壊ではなく選別へ／米利上げ停止はいつ？／春闘5％割れ・景気後退の声も《Series2027・大川智宏×永濱利廣・前編》」 https://www.youtube.com/watch?v=Ybd-ftrJTZo\n・楽待 RAKUMACHI「【空前の産業革命】2027年も日米株高は止まらない！／「AIバブル崩壊説」は幻想、日の丸半導体は大復活へ／マグニフィセント7は割安／NVIDIA問題は杞憂《Series2027・武者陵司》」 https://www.youtube.com/watch?v=ixu_WJq8mhQ",
+      "pub_date": "Sat, 02 Jan 2027 01:17:01 +0900",
+      "url": "https://github.com/roak999/yt-podcast/releases/download/ep-20270102-0117/ep-20270102-0117.mp3",
+      "bytes": 14404140,
+      "duration": "00:30:00"
+    },
     {
       "tag": "ep-20270101-0116",
       "guid": "ep-20270101-0116",
@@ -304,18 +311,7 @@
       "url": "https://github.com/roak999/yt-podcast/releases/download/ep-20261219-0127/ep-20261219-0127.mp3",
       "bytes": 12635826,
       "duration": "00:26:19"
-    },
-    {
-      "tag": "ep-20261218-0117",
-      "guid": "ep-20261218-0117",
-      "title": "12/17 日経平均1732円高も警戒感残る相場動向",
-      "day": "2026-12-17",
-      "description": "2026年12月17日の相場を解説した2本の動画を紹介。半導体株急反発による日経平均大幅高の背景や、節税売り・米国株リスクに対する今後の立ち回り方をまとめます。\n\n取り上げた動画:\n・株投ハタチャンネル「12月17日(木）日経平均終値は1732円高の5万9765円と高値引け。日足は逆三尊型（トリプル底）。AI・半導体株中心に買い優勢。」 https://www.youtube.com/watch?v=maYS_jfCmKQ\n・朝倉慶のASK1「2026年12月17日【アドバンテスト・SBGが牽引　日経平均59,765円】（市況放送【毎日配信】）」 https://www.youtube.com/watch?v=5YfhxZMu-wo",
-      "pub_date": "Fri, 18 Dec 2026 01:17:31 +0900",
-      "url": "https://github.com/roak999/yt-podcast/releases/download/ep-20261218-0117/ep-20261218-0117.mp3",
-      "bytes": 14877042,
-      "duration": "00:30:59"
     }
   ],
-  "last_collect_at": "2027-01-01T01:14:20.671122+09:00"
+  "last_collect_at": "2027-01-02T01:14:31.261871+09:00"
 }

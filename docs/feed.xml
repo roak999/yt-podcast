@@ -11,6 +11,19 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
     <item>
+      <title>1/1 2027年の株価見通しとAI相場のゆくえ</title>
+      <description>2027年1月1日に配信された2本の動画から、2027年の日米株価見通しやAI相場の変化を解説します。日経平均の7万円超えの可能性やAI銘柄の選別、政策や客観的データに基づく投資判断のポイントを分かりやすく整理してお伝えします。
+
+取り上げた動画:
+・楽待 RAKUMACHI「【2027年の日経平均】「7万円超え」はある？／AI相場は崩壊ではなく選別へ／米利上げ停止はいつ？／春闘5％割れ・景気後退の声も《Series2027・大川智宏×永濱利廣・前編》」 https://www.youtube.com/watch?v=Ybd-ftrJTZo
+・楽待 RAKUMACHI「【空前の産業革命】2027年も日米株高は止まらない！／「AIバブル崩壊説」は幻想、日の丸半導体は大復活へ／マグニフィセント7は割安／NVIDIA問題は杞憂《Series2027・武者陵司》」 https://www.youtube.com/watch?v=ixu_WJq8mhQ</description>
+      <pubDate>Sat, 02 Jan 2027 01:17:01 +0900</pubDate>
+      <guid isPermaLink="false">ep-20270102-0117</guid>
+      <enclosure url="https://github.com/roak999/yt-podcast/releases/download/ep-20270102-0117/ep-20270102-0117.mp3" length="14404140" type="audio/mpeg"/>
+      <itunes:duration>00:30:00</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>12/31 米金利高止まりの真相とオルカンへの影響</title>
       <description>2026年12月31日公開のいけがみさんの動画を解説。米国の財政赤字と長期金利高止まりの背景にある債券自警団の動きや、為替変動がオルカンや日本株に与える影響、個人投資家が取るべき備えを分かりやすく整理します。
 
@@ -195,19 +208,6 @@
       <guid isPermaLink="false">ep-20261219-0127</guid>
       <enclosure url="https://github.com/roak999/yt-podcast/releases/download/ep-20261219-0127/ep-20261219-0127.mp3" length="12635826" type="audio/mpeg"/>
       <itunes:duration>00:26:19</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>12/17 日経平均1732円高も警戒感残る相場動向</title>
-      <description>2026年12月17日の相場を解説した2本の動画を紹介。半導体株急反発による日経平均大幅高の背景や、節税売り・米国株リスクに対する今後の立ち回り方をまとめます。
-
-取り上げた動画:
-・株投ハタチャンネル「12月17日(木）日経平均終値は1732円高の5万9765円と高値引け。日足は逆三尊型（トリプル底）。AI・半導体株中心に買い優勢。」 https://www.youtube.com/watch?v=maYS_jfCmKQ
-・朝倉慶のASK1「2026年12月17日【アドバンテスト・SBGが牽引　日経平均59,765円】（市況放送【毎日配信】）」 https://www.youtube.com/watch?v=5YfhxZMu-wo</description>
-      <pubDate>Fri, 18 Dec 2026 01:17:31 +0900</pubDate>
-      <guid isPermaLink="false">ep-20261218-0117</guid>
-      <enclosure url="https://github.com/roak999/yt-podcast/releases/download/ep-20261218-0117/ep-20261218-0117.mp3" length="14877042" type="audio/mpeg"/>
-      <itunes:duration>00:30:59</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
