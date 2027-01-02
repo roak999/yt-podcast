@@ -11,9 +11,6 @@
     "いけがみ": "UCkh8USYh3M-4C94dJQonIgQ"
   },
   "processed": {
-    "MUWdN4dU9Ec": "2026-12-03",
-    "UgJd_y3AVwg": "2026-12-03",
-    "xMZZs33FrjY": "2026-12-03",
     "1HlRi6ET37s": "2026-12-04",
     "cwIpen47RQs": "2026-12-04",
     "3gg3gc7D2o4": "2026-12-04",
@@ -155,9 +152,23 @@
     "uWn-BzLHqJw": "2026-12-31",
     "ywuTNyvjQCs": "2027-01-01",
     "Ybd-ftrJTZo": "2027-01-02",
-    "ixu_WJq8mhQ": "2027-01-02"
+    "ixu_WJq8mhQ": "2027-01-02",
+    "4WcC43OKAVs": "2027-01-03",
+    "6JiGKrg3n-o": "2027-01-03",
+    "RZxG0x6HG8Q": "2027-01-03"
   },
   "episodes": [
+    {
+      "tag": "ep-20270103-0120",
+      "guid": "ep-20270103-0120",
+      "title": "1/2 2027年始動！中東緊迫と日本株大激論",
+      "day": "2027-01-02",
+      "description": "2027年1月2日配信の動画3本を整理。緊迫するイラン情勢と原油高リスク、50代からのETF長期投資の要点、そして日経平均10万円説対停滞説の大激論まで、激動の年明けに知っておくべきポイントを解説します。\n\n取り上げた動画:\n・楽待 RAKUMACHI「【速報解説】米国がイラン再攻撃、戦火はヨーロッパに拡大も!? 世界を巻き込み情勢不安定化か ／米国・イスラエルの狙いは「体制転換」／ ホルムズ海峡のさらなる制限強化は?《田中浩一郎》」 https://www.youtube.com/watch?v=4WcC43OKAVs\n・いけがみ「【50代以上必見】毎月コツコツ1万円で資産2000万円を作る最短ルート｜30分でわかるETFのすべて」 https://www.youtube.com/watch?v=6JiGKrg3n-o\n・楽待 RAKUMACHI「【井村俊哉VS朝倉慶】2027年「株はしばらく上がらない」VS「日経平均10万円」初対談でカリスマ2人が大激論！《前編》」 https://www.youtube.com/watch?v=RZxG0x6HG8Q",
+      "pub_date": "Sun, 03 Jan 2027 01:20:35 +0900",
+      "url": "https://github.com/roak999/yt-podcast/releases/download/ep-20270103-0120/ep-20270103-0120.mp3",
+      "bytes": 15160045,
+      "duration": "00:31:34"
+    },
     {
       "tag": "ep-20270102-0117",
       "guid": "ep-20270102-0117",
@@ -300,18 +311,7 @@
       "url": "https://github.com/roak999/yt-podcast/releases/download/ep-20261221-0117/ep-20261221-0117.mp3",
       "bytes": 15662155,
       "duration": "00:32:37"
-    },
-    {
-      "tag": "ep-20261219-0127",
-      "guid": "ep-20261219-0127",
-      "title": "12/18 日経平均6万円回復と日銀利上げの波紋",
-      "day": "2026-12-18",
-      "description": "2026年12月18日配信の投資動画5本を総まとめ。日経平均株価が6万円台を回復し底打ち感が強まる一方、日銀の政策金利1.5パーセントへの利上げ決定やキオクシアの米国上場戦略など、市場の転換点となる重要トピックを分かりやすく整理します。\n\n取り上げた動画:\n・朝倉慶のASK1「2026年12月18日　年末年始は踏み上げ相場　売り方は水びたし【朝倉慶の株式投資・株式相場解説】」 https://www.youtube.com/watch?v=Gff9jWjmXPE\n・株投ハタチャンネル「12月18日(金）日経平均716円高、6万円回復。AIの好材料が相次ぎAI関連を中心に買いを集める。5日線は右肩上がりへ変化。」 https://www.youtube.com/watch?v=IsDH8cfJOCo\n・朝倉慶のASK1「2026年12月18日【日経平均続伸！　AI関連悲観の行き過ぎの反動も】（市況放送【毎日配信】）」 https://www.youtube.com/watch?v=_0qdBUDHyfc\n・いけがみ「【日銀 利上げ 1.5%】日経平均が34年戻らなかった1989年と同じ「年3回の利上げ」…今回も同じ道をたどるのか？新NISA・日本株・預金がどうなるのかを投資銀行出身が徹底解説」 https://www.youtube.com/watch?v=cOE7AE04eEA\n・izumidaizm「【キオクシア】“ただの自社株買い“じゃない!?最大2.2兆円で買う株は米国上場（ADR）への布石｜海外の投資家に買ってもらう狙い｜株主は得か損か!?【元機関投資家が解説】」 https://www.youtube.com/watch?v=meh9QAtUheg",
-      "pub_date": "Sat, 19 Dec 2026 01:27:51 +0900",
-      "url": "https://github.com/roak999/yt-podcast/releases/download/ep-20261219-0127/ep-20261219-0127.mp3",
-      "bytes": 12635826,
-      "duration": "00:26:19"
     }
   ],
-  "last_collect_at": "2027-01-02T01:14:31.261871+09:00"
+  "last_collect_at": "2027-01-03T01:14:45.512676+09:00"
 }

@@ -11,6 +11,20 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
     <item>
+      <title>1/2 2027年始動！中東緊迫と日本株大激論</title>
+      <description>2027年1月2日配信の動画3本を整理。緊迫するイラン情勢と原油高リスク、50代からのETF長期投資の要点、そして日経平均10万円説対停滞説の大激論まで、激動の年明けに知っておくべきポイントを解説します。
+
+取り上げた動画:
+・楽待 RAKUMACHI「【速報解説】米国がイラン再攻撃、戦火はヨーロッパに拡大も!? 世界を巻き込み情勢不安定化か ／米国・イスラエルの狙いは「体制転換」／ ホルムズ海峡のさらなる制限強化は?《田中浩一郎》」 https://www.youtube.com/watch?v=4WcC43OKAVs
+・いけがみ「【50代以上必見】毎月コツコツ1万円で資産2000万円を作る最短ルート｜30分でわかるETFのすべて」 https://www.youtube.com/watch?v=6JiGKrg3n-o
+・楽待 RAKUMACHI「【井村俊哉VS朝倉慶】2027年「株はしばらく上がらない」VS「日経平均10万円」初対談でカリスマ2人が大激論！《前編》」 https://www.youtube.com/watch?v=RZxG0x6HG8Q</description>
+      <pubDate>Sun, 03 Jan 2027 01:20:35 +0900</pubDate>
+      <guid isPermaLink="false">ep-20270103-0120</guid>
+      <enclosure url="https://github.com/roak999/yt-podcast/releases/download/ep-20270103-0120/ep-20270103-0120.mp3" length="15160045" type="audio/mpeg"/>
+      <itunes:duration>00:31:34</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>1/1 2027年の株価見通しとAI相場のゆくえ</title>
       <description>2027年1月1日に配信された2本の動画から、2027年の日米株価見通しやAI相場の変化を解説します。日経平均の7万円超えの可能性やAI銘柄の選別、政策や客観的データに基づく投資判断のポイントを分かりやすく整理してお伝えします。
 
@@ -192,22 +206,6 @@
       <guid isPermaLink="false">ep-20261221-0117</guid>
       <enclosure url="https://github.com/roak999/yt-podcast/releases/download/ep-20261221-0117/ep-20261221-0117.mp3" length="15662155" type="audio/mpeg"/>
       <itunes:duration>00:32:37</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>12/18 日経平均6万円回復と日銀利上げの波紋</title>
-      <description>2026年12月18日配信の投資動画5本を総まとめ。日経平均株価が6万円台を回復し底打ち感が強まる一方、日銀の政策金利1.5パーセントへの利上げ決定やキオクシアの米国上場戦略など、市場の転換点となる重要トピックを分かりやすく整理します。
-
-取り上げた動画:
-・朝倉慶のASK1「2026年12月18日　年末年始は踏み上げ相場　売り方は水びたし【朝倉慶の株式投資・株式相場解説】」 https://www.youtube.com/watch?v=Gff9jWjmXPE
-・株投ハタチャンネル「12月18日(金）日経平均716円高、6万円回復。AIの好材料が相次ぎAI関連を中心に買いを集める。5日線は右肩上がりへ変化。」 https://www.youtube.com/watch?v=IsDH8cfJOCo
-・朝倉慶のASK1「2026年12月18日【日経平均続伸！　AI関連悲観の行き過ぎの反動も】（市況放送【毎日配信】）」 https://www.youtube.com/watch?v=_0qdBUDHyfc
-・いけがみ「【日銀 利上げ 1.5%】日経平均が34年戻らなかった1989年と同じ「年3回の利上げ」…今回も同じ道をたどるのか？新NISA・日本株・預金がどうなるのかを投資銀行出身が徹底解説」 https://www.youtube.com/watch?v=cOE7AE04eEA
-・izumidaizm「【キオクシア】“ただの自社株買い“じゃない!?最大2.2兆円で買う株は米国上場（ADR）への布石｜海外の投資家に買ってもらう狙い｜株主は得か損か!?【元機関投資家が解説】」 https://www.youtube.com/watch?v=meh9QAtUheg</description>
-      <pubDate>Sat, 19 Dec 2026 01:27:51 +0900</pubDate>
-      <guid isPermaLink="false">ep-20261219-0127</guid>
-      <enclosure url="https://github.com/roak999/yt-podcast/releases/download/ep-20261219-0127/ep-20261219-0127.mp3" length="12635826" type="audio/mpeg"/>
-      <itunes:duration>00:26:19</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
